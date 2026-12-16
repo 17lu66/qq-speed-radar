@@ -1,0 +1,779 @@
+{
+  "updated": "2026-12-17",
+  "events": [
+    {
+      "id": "auto-abeb23c27abcf93965",
+      "name": "双色幻生套装「花落鸣莺」寻宝首发",
+      "cat": "服飾",
+      "mode": "幻生",
+      "kind": "首發",
+      "start": "2026-10-02",
+      "end": "2026-11-01",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-7638183ac629492c4a",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "auto-025e3e99c64db2d7a5",
+      "name": "点券许愿池上新：冰绒初雪 / 音浪甜心 / 绵云绒心 / 喵呜吐司",
+      "cat": "其他",
+      "mode": "點券・許願池",
+      "kind": "首發",
+      "start": "2026-10-30",
+      "end": "2026-12-30",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-648d22fc60ed4382ab",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "auto-7f272e74e0d0cad97e",
+      "name": "暖冬心绪套装（累计登录领取）",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "活動",
+      "start": "2026-11-06",
+      "end": "2026-11-29",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-3b2bdbbded0a69d14b",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "auto-b223132a55bdbdcf46",
+      "name": "两款点券 A 车限时返场：科技先锋 / 赤焰骑士",
+      "cat": "其他",
+      "mode": "點券・工坊",
+      "kind": "返場",
+      "start": "2026-11-07",
+      "end": "2026-11-30",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-236dcd6723e8f45f8d",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "auto-da87747f6892528011",
+      "name": "S联赛秋季赛·秋决主题活动 + 点券 A 车金刃黄蜂限时返场",
+      "cat": "其他",
+      "mode": "點券・禮包",
+      "kind": "返場",
+      "start": "2026-11-10",
+      "end": "2026-11-23",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-a1faff5a9c90ffd03d",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "lion",
+      "name": "金焰圣狮",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "首發",
+      "start": "2026-11-14",
+      "end": "",
+      "unit": "幻境能量",
+      "price": 10,
+      "units": null,
+      "source": "gold",
+      "notes": "結束日期未公布；每抽消耗請核對遊戲。",
+      "pity": null
+    },
+    {
+      "id": "jiye",
+      "name": "极夜幽冥",
+      "cat": "賽車",
+      "mode": "點券・禮包",
+      "kind": "返場",
+      "start": "2026-11-30",
+      "end": "2026-12-20",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "dec1",
+      "notes": "使用禮包券，100點券/個；每抽消耗未核實。"
+    },
+    {
+      "id": "auto-0d267ddee80cb29877",
+      "name": "40 抽必得永久 A 车活动限时回归",
+      "cat": "其他",
+      "mode": "活動",
+      "kind": "活動",
+      "start": "2026-12-01",
+      "end": "2027-01-24",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "archive-7f0f894d608b77813f",
+      "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "free40",
+      "name": "40抽必得永久A車",
+      "cat": "福利",
+      "mode": "任務抽獎",
+      "kind": "福利",
+      "start": "2026-12-01",
+      "end": "2027-01-24",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "dec1",
+      "notes": "完成指定任務取得抽獎機會，40抽從備選中選一輛。非付費保底。"
+    },
+    {
+      "id": "snow",
+      "name": "雪色幻想",
+      "cat": "服飾",
+      "mode": "點券星願寶盒",
+      "kind": "首發",
+      "start": "2026-12-01",
+      "end": "2027-01-01",
+      "unit": "點券",
+      "price": 100,
+      "units": 1,
+      "source": "dec1",
+      "notes": "點券活動，不計入鑽石或人民幣。",
+      "pity": null
+    },
+    {
+      "id": "yutu",
+      "name": "玉兔雷诺／龙珏雷诺",
+      "cat": "賽車",
+      "mode": "點券・工坊",
+      "kind": "返場",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "dec1",
+      "notes": "使用紫電能源，300點券/個；每抽消耗未核實。"
+    },
+    {
+      "id": "dream",
+      "name": "芳时予梦／璀璨星澜",
+      "cat": "服飾",
+      "mode": "星願寶盒",
+      "kind": "首發",
+      "start": "2026-12-04",
+      "end": "2027-01-10",
+      "unit": "星願水晶",
+      "price": 10,
+      "units": null,
+      "source": "17173",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "blue",
+      "name": "蓝泪星冕／绝冕浮庭",
+      "cat": "服飾",
+      "mode": "星月轉盤",
+      "kind": "首發",
+      "start": "2026-12-11",
+      "end": "2027-01-17",
+      "unit": "水晶球",
+      "price": 10,
+      "units": 3,
+      "source": "lin",
+      "notes": "玩家整理；官方公開預告確認12/11上架，結束日及消耗請核對遊戲。",
+      "pity": null
+    },
+    {
+      "id": "pass",
+      "name": "原野风韵",
+      "cat": "福利",
+      "mode": "一元通行證",
+      "kind": "福利",
+      "start": "2026-12-14",
+      "end": "2026-12-27",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "source": "archive",
+      "notes": "開通及累登活動；以遊戲內顯示為準。",
+      "pity": null
+    },
+    {
+      "id": "welfare",
+      "name": "九周年生日許願",
+      "cat": "福利",
+      "mode": "周年福利",
+      "kind": "福利",
+      "start": "2026-12-14",
+      "end": "",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "source": "ann2",
+      "notes": "已公布開始日期，結束日期未核實。",
+      "pity": null
+    },
+    {
+      "id": "fox",
+      "name": "九尾狐灵",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "unit": "幻境能量",
+      "price": 10,
+      "units": 2,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "seat",
+      "name": "狐魅仙灵",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "unit": "摘星幣",
+      "price": 10,
+      "units": 3,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "suits",
+      "name": "鸣剑·曳影／青丘·九尾",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "unit": "水晶球",
+      "price": 10,
+      "units": 3,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "sword",
+      "name": "剑芯·曳影",
+      "cat": "賽車",
+      "mode": "工坊",
+      "kind": "返場",
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "unit": "橙光能源",
+      "price": 30,
+      "units": null,
+      "source": "archive",
+      "notes": "A 車；充能及抽取規則以遊戲內為準。",
+      "pity": null
+    },
+    {
+      "id": "ink",
+      "name": "墨色星辞",
+      "cat": "服飾",
+      "mode": "星願寶盒",
+      "kind": "首發",
+      "start": "2026-12-18",
+      "end": "2027-01-23",
+      "unit": "星願水晶",
+      "price": 10,
+      "units": null,
+      "source": "archive",
+      "notes": "動作套裝；未核實單抽消耗量及保底。",
+      "pity": null
+    },
+    {
+      "id": "cloud",
+      "name": "云逍",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "unit": "機甲源石",
+      "price": 30,
+      "units": null,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "cloudskin",
+      "name": "云逍 昭神",
+      "cat": "皮膚",
+      "mode": "皮膚召喚",
+      "kind": "返場",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "unit": "機甲源石",
+      "price": 30,
+      "units": null,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "pet",
+      "name": "驱魔天师",
+      "cat": "寵物",
+      "mode": "寵物秘境",
+      "kind": "返場",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "unit": "寵物能量",
+      "price": 20,
+      "units": null,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    },
+    {
+      "id": "warm",
+      "name": "绒光轻暖／银白星冕",
+      "cat": "名片",
+      "mode": "許願池",
+      "kind": "首發",
+      "start": "2026-12-20",
+      "end": "2027-01-03",
+      "unit": "許願金幣",
+      "price": 30,
+      "units": null,
+      "source": "archive",
+      "notes": "",
+      "pity": null
+    }
+  ],
+  "sources": {
+    "archive": {
+      "name": "QQ飛車手遊官方頻道・12/15 活動整理",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_c09a206bbe8e08001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-15"
+    },
+    "fo": {
+      "name": "佛系明珠・12/15 爆料",
+      "url": "https://www.sina.cn/news/detail/5376180813302537.html",
+      "level": "玩家爆料",
+      "date": "2026-12-15"
+    },
+    "lin": {
+      "name": "琳崽 LinaBell・活動整理",
+      "url": "https://www.sina.cn/media/6437266238",
+      "level": "玩家整理",
+      "date": "2026-12-15"
+    },
+    "17173": {
+      "name": "17173・12/1 手遊活動速遞",
+      "url": "https://news.17173.com/content/12012026/111125134.shtml",
+      "level": "媒體轉載",
+      "date": "2026-12-01"
+    },
+    "gold": {
+      "name": "17173・11/10 手遊活動速遞",
+      "url": "https://news.17173.com/content/11102026/155948722.shtml",
+      "level": "媒體轉載",
+      "date": "2026-11-10"
+    },
+    "ann": {
+      "name": "17173・九周年福利",
+      "url": "https://news.17173.com/content/12022026/174224160.shtml",
+      "level": "媒體轉載",
+      "date": "2026-12-02"
+    },
+    "ann2": {
+      "name": "17173・九周年福利第二彈",
+      "url": "https://news.17173.com/content/12092026/144417642.shtml",
+      "level": "媒體轉載",
+      "date": "2026-12-09"
+    },
+    "blue": {
+      "name": "佛系明珠・星月轉盤預告",
+      "url": "https://www.sina.cn/news/detail/5373557472760075.html",
+      "level": "玩家爆料",
+      "date": "2026-12-08"
+    },
+    "official": {
+      "name": "QQ 飛車手遊官網",
+      "url": "https://speedm.qq.com/",
+      "level": "官方入口",
+      "date": ""
+    },
+    "dec1": {
+      "name": "QQ飛車手遊官方頻道・12/1",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-01"
+    },
+    "archive-7f0f894d608b77813f": {
+      "name": "手遊活動檔案・40 抽必得永久 A 车活动限时回归",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": ""
+    },
+    "archive-648d22fc60ed4382ab": {
+      "name": "手遊活動檔案・点券许愿池上新：冰绒初雪 / 音浪甜心 / 绵云绒心 / 喵呜吐司",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": ""
+    },
+    "archive-236dcd6723e8f45f8d": {
+      "name": "手遊活動檔案・两款点券 A 车限时返场：科技先锋 / 赤焰骑士",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": ""
+    },
+    "archive-3b2bdbbded0a69d14b": {
+      "name": "手遊活動檔案・暖冬心绪套装（累计登录领取）",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": ""
+    },
+    "archive-a1faff5a9c90ffd03d": {
+      "name": "手遊活動檔案・S联赛秋季赛·秋决主题活动 + 点券 A 车金刃黄蜂限时返场",
+      "url": "https://news.qq.com/rain/a/20261110A0F20700",
+      "level": "官方轉述",
+      "date": ""
+    },
+    "archive-7638183ac629492c4a": {
+      "name": "手遊活動檔案・双色幻生套装「花落鸣莺」寻宝首发",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": ""
+    }
+  },
+  "platform": "cn-mobile",
+  "sync": {
+    "checkedAt": "2026-12-17T02:48:07+08:00",
+    "sources": {
+      "活動檔案": {
+        "ok": true,
+        "count": 43
+      },
+      "佛系明珠": {
+        "ok": false,
+        "count": 0
+      },
+      "手遊官方": {
+        "ok": false,
+        "count": 0
+      }
+    },
+    "platform": "cn-mobile"
+  },
+  "news": [
+    {
+      "id": "archive-7f0f894d608b77813f",
+      "title": "40 抽必得永久 A 车活动限时回归",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "archive-924431307b5ebc9758",
+      "title": "雪色幻想套装首发（点券寻宝 · 星愿宝盒）",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "archive-421207489467ef003f",
+      "title": "点券 A 车 玉兔雷诺 / 龙珏雷诺 返场（点券寻宝 · 赛车工坊）",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "archive-72a553001a23e493c2",
+      "title": "点券 A 车 极夜幽冥 携套装限时返场（点券寻宝 · 礼包）",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "archive-59c86c4792c8d73049",
+      "title": "全新骑宠「金焰圣狮」骑宠幻境首发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-14"
+    },
+    {
+      "id": "archive-d7236548dc55dcaf3a",
+      "title": "清新福建版本「八闽山海」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "archive-69dc43a53cd546037c",
+      "title": "2026 年 S 联赛秋季赛（决赛 / 秋决赛段）",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "archive-b24260921f91e0b32d",
+      "title": "版本主题季「繁花比翼」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "archive-648d22fc60ed4382ab",
+      "title": "点券许愿池上新：冰绒初雪 / 音浪甜心 / 绵云绒心 / 喵呜吐司",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "archive-236dcd6723e8f45f8d",
+      "title": "两款点券 A 车限时返场：科技先锋 / 赤焰骑士",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-11-07"
+    },
+    {
+      "id": "archive-3b2bdbbded0a69d14b",
+      "title": "暖冬心绪套装（累计登录领取）",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "archive-a1faff5a9c90ffd03d",
+      "title": "S联赛秋季赛·秋决主题活动 + 点券 A 车金刃黄蜂限时返场",
+      "url": "https://news.qq.com/rain/a/20261110A0F20700",
+      "level": "官方轉述",
+      "date": "2026-11-10"
+    },
+    {
+      "id": "archive-7638183ac629492c4a",
+      "title": "双色幻生套装「花落鸣莺」寻宝首发",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "archive-8998dd6d52cedc1f52",
+      "title": "第十三届赛事 · 全民娱乐趣味赛",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "archive-da5c75530cf56f8628",
+      "title": "S54 赛季「奇遇暹游」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "archive-b72a7d64f1af326f76",
+      "title": "暑期大版本「星穹竞速季」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "archive-61a6c7b569438d5b83",
+      "title": "S51 赛季「马力全开」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "archive-79bc729a45da454593",
+      "title": "不删档测试（公测）开启",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2017-12-27"
+    },
+    {
+      "id": "archive-ce5ef0ed42edf62a16",
+      "title": "看直播赢神威泰坦机甲！12月18日晚20点，9周年版本前瞻直播即将开启！",
+      "url": "https://www.bilibili.com/video/BV1Z3UAzGEUj",
+      "level": "官方轉述",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "archive-2cf82f06a2f8ca7a3d",
+      "title": "「梦幻庄园多人垂钓」玩法指南来袭！12月24日，欢乐开钓不“空军”！",
+      "url": "https://www.bilibili.com/video/BV19UUMzHEQi",
+      "level": "官方轉述",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "archive-3feccc20619c4a952d",
+      "title": "QQ飞车9周年庆典12月24日开幕，官方列出五项内容",
+      "url": "https://www.bilibili.com/video/BV12JywzVEzp",
+      "level": "官方轉述",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "archive-7b1251a72bcd7ef916",
+      "title": "部分系统概率公示说明（第245期）——官网新闻页发布，正文为官方原图，本站只登记索引",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/28531/m19689/202612/994334.shtml",
+      "level": "官方轉述",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "archive-2828b06d52b33c1d64",
+      "title": "KFC炸鸡×TiMi 金牌试吃员小橘子已上线！",
+      "url": "https://www.bilibili.com/video/BV1KtCFzTEhH",
+      "level": "官方轉述",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "archive-e51f46575cac56733e",
+      "title": "全新魔法套装「蓝泪星冕」曝光！",
+      "url": "https://www.bilibili.com/video/BV1GQCuzrEmo",
+      "level": "官方轉述",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "archive-363211eded74b23313",
+      "title": "「T-云旌」阿尔法机甲携三国系列皮肤「云旌 吕布」限时返场！",
+      "url": "https://www.bilibili.com/video/BV1KAksziEML",
+      "level": "官方轉述",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "archive-5952ec7bc5c5860cc2",
+      "title": "兰博基尼Veneno 周年限定特性 12/24–2027/3/3 限时开启，官方称全民免费开",
+      "url": "https://www.bilibili.com/video/BV1FVkszfEfi",
+      "level": "官方轉述",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "archive-f634d2ec5cd87c597a",
+      "title": "9 周年福利第一弹：40 抽必得永久 A 车 12/1–1/24，雪色幻想套装、两款点券 A 车返场同期上线",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "archive-b4bb43cbc0aab79984",
+      "title": "官方「本周活动速递」：薄霜静夜动作套装上新，霜白礼契套装首发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_a845046b96450e001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "archive-e15ad8ffd6d66fd814",
+      "title": "9 周年福利 12 月 24 日起，官方确认老友 A 车/皮肤/1000 钻石免费送",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_e6ec026bbace05001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "archive-9fafdfaa35d4b6af9a",
+      "title": "9 周年「9 爱玩」动态爆料已发，细则官方称还在整理",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_9cad026b41ba02001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "archive-89716f2a70ddac9fc8",
+      "title": "官方确认 11 月 19 日更新版本，「新版本爆料①」已发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_f18df46a426501001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-11"
+    },
+    {
+      "id": "archive-c80f83d32f2ffdcd03",
+      "title": "全新骑宠「金焰圣狮」11 月 14 日首发，骑宠幻境抽取",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "archive-713aace59081cb6af4",
+      "title": "S55 赛季「繁花比翼」开启，图池与玩法更新",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "archive-06f785195742adf7c1",
+      "title": "全新双色幻生套装「花落鸣莺」寻宝首发，双节好礼同步",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "archive-78311ee4e0db483894",
+      "title": "第十三届赛事 · 全民娱乐趣味赛正式开启",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "archive-c90f0c4b9c1da70ed3",
+      "title": "清新福建版本「八闽山海」上线（福建文旅联动）",
+      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18865096",
+      "level": "官方轉述",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "archive-5db2cd697bbd051e7d",
+      "title": "2026 年 S 联赛秋季赛正式开赛",
+      "url": "https://speedm.qq.com/gicp/news/222/18861795.html",
+      "level": "官方轉述",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "archive-ea3f19cdf28a740072",
+      "title": "全新版本爆料①：S 联赛秋季赛 / 清新福建 / 幻生套装",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "archive-39ad48798ae27e3c0c",
+      "title": "S54 赛季「奇遇暹游」开启，「暗夜逃生」玩法与新版本同步上线",
+      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18836871",
+      "level": "官方轉述",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "archive-757a7b7a581a4cd93b",
+      "title": "暑期大版本「星穹竞速季」全服推送",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "archive-5e1c22dba6b674e2cc",
+      "title": "S51 赛季「马力全开」开启",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "archive-2e915721bcbf98b3b6",
+      "title": "九周年福利第三弹：许愿(即日-1/24)、生日礼物(12/18晚-1/17)、周末银行(12/18-20)",
+      "url": "https://news.qq.com/rain/a/20261216A00E3J00",
+      "level": "官方轉述",
+      "date": "2026-12-16"
+    }
+  ],
+  "lastActivitySync": "2026-12-17T02:48:07+08:00"
+}
