@@ -1783,7 +1783,7 @@
   },
   "platform": "cn-mobile",
   "sync": {
-    "checkedAt": "2026-12-17T04:29:36+08:00",
+    "checkedAt": "2026-12-17T06:26:49+08:00",
     "sources": {
       "活動檔案": {
         "ok": true,
@@ -1801,7 +1801,7 @@
         "ok": false,
         "count": 0,
         "attempted": 0,
-        "year": 2022
+        "year": 2023
       },
       "跨站・Bing": {
         "ok": true,
@@ -2408,7 +2408,7 @@
       "note": "登入並完成指定任務取得抽獎機會；每10抽增加一輛候選車，40抽從4輛候選車選1輛永久A車。非付費保底。"
     }
   ],
-  "lastActivitySync": "2026-12-17T04:29:36+08:00",
+  "lastActivitySync": "2026-12-17T06:26:49+08:00",
   "historyVisited": [
     "https://news.17173.com/content/02082025/203027210.shtml",
     "https://news.17173.com/content/10032026/224905135.shtml",
@@ -2425,8 +2425,8 @@
     "https://news.17173.com/content/05102025/173004708.shtml": "2026-12-17"
   },
   "crossStats": {
-    "year": 2026,
-    "item": "01机甲赛车云旌限时返场",
+    "year": 2018,
+    "item": "02机甲皮肤云旌 金阙聚财限时返场",
     "queries": 10,
     "checked": 0,
     "accepted": 0,
