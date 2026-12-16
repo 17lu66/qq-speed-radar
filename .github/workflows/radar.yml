@@ -1,0 +1,47 @@
+name: 飛車雷達自動更新與發布
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: radar-pages
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install website files
+        run: |
+          if [ ! -f site/index.html ]; then
+            unzip -o QQSpeed_Radar_V2_AutoUpdate.zip -x '.github/*'
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s scripts -p 'test_*.py'
+      - run: python scripts/update.py
+      - name: Persist latest data
+        run: |
+          git config user.name 'speed-radar-bot'
+          git config user.email 'speed-radar-bot@users.noreply.github.com'
+          git add site scripts/update.py scripts/test_update.py requirements.txt README.txt
+          if ! git diff --cached --quiet; then git commit -m 'Refresh mobile-only public data'; git push; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
