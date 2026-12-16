@@ -123,12 +123,16 @@ def merge(old,events,news,sources):
     for e in events:
         duplicates=[x for x in existing.values() if x['start']==e['start'] and (norm(x['name'])==norm(e['name']) or (len(norm(x['name']))>=4 and norm(x['name']) in norm(e['name'])))]
         if not duplicates: existing[e['id']]=e
-    old['events']=sorted(existing.values(),key=lambda e:(e['start'],e['id']))[-1000:]
+    images={x['name']:(x.get('image'),x.get('imageSource'),x.get('imageNote')) for x in existing.values() if x.get('image')}
+    for x in existing.values():
+        if not x.get('image') and x['name'] in images:
+            im,src,note=images[x['name']]; x.update(image=im,imageSource=src or x['source'],imageNote='同名物品歷史外觀圖，非當期海報')
+    old['events']=sorted(existing.values(),key=lambda e:(e['start'],e['id']))[-4500:]
     old['sources'].update(sources)
     # Keep source entries used by events, plus the hand-curated links.
     used={e['source'] for e in old['events']}
     old['sources']={k:v for k,v in old['sources'].items() if k in used or not k.startswith('archive-')}
-    items={n['id']:n for n in old.get('news',[])}; items.update({n['id']:n for n in news}); old['news']=list(items.values())[-120:]
+    items={n['id']:n for n in old.get('news',[])}; items.update({n['id']:n for n in news}); old['news']=sorted(items.values(),key=lambda n:n.get('date','') or '')[-350:]
     return old
 
 def main():
@@ -144,6 +148,15 @@ def main():
             found=search_news(query,name); news.extend(found)
             state[name]={'ok':bool(found),'count':len(found)}
         except Exception as exc: state[name]={'ok':False,'error':type(exc).__name__}
+    try:
+        from history import discover
+        he, hs, state["歷史返場搜尋"] = discover(old); events.extend(he); sources.update(hs)
+    except Exception as exc: state["歷史返場搜尋"]={"ok":False,"error":type(exc).__name__}
+    try:
+        from crossweb import discover as cross_discover
+        ce,cn,cs,st=cross_discover(old);events.extend(ce);news.extend(cn);sources.update(cs)
+        state.update({'跨站・'+k:v for k,v in st.items()})
+    except Exception as exc:state['跨站搜尋']={'ok':False,'error':type(exc).__name__}
     previous_ids={e['id'] for e in old['events']}; merge(old,events,news,sources)
     if {e['id'] for e in old['events']}-previous_ids: old['updated']=now[:10]
     old['sync']={'checkedAt':now,'sources':state,'platform':'cn-mobile'}

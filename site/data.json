@@ -2,6 +2,921 @@
   "updated": "2026-12-17",
   "events": [
     {
+      "id": "old-crown",
+      "name": "星之王冠",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2020-01-04",
+      "end": "2020-01-17",
+      "source": "old2019vote",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "兩周年返場"
+    },
+    {
+      "id": "old-s",
+      "name": "S-追光者",
+      "cat": "賽車",
+      "mode": "工坊",
+      "kind": "返場",
+      "start": "2020-01-10",
+      "end": "2020-01-16",
+      "source": "old2020a",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史返場"
+    },
+    {
+      "id": "old-sea",
+      "name": "海神",
+      "cat": "賽車",
+      "mode": "納米車間",
+      "kind": "返場",
+      "start": "2020-01-10",
+      "end": "2020-01-16",
+      "source": "old2020a",
+      "unit": "充能晶體",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "亦可使用納米芯片兌換"
+    },
+    {
+      "id": "old-sea-clothes",
+      "name": "海之境",
+      "cat": "服飾",
+      "mode": "納米車間",
+      "kind": "返場",
+      "start": "2020-01-10",
+      "end": "2020-01-16",
+      "source": "old2020a",
+      "unit": "充能晶體",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "亦可使用納米芯片兌換"
+    },
+    {
+      "id": "old-dragon",
+      "name": "水龙吟",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2020-01-18",
+      "end": "2020-02-01",
+      "source": "old2019vote",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "兩周年返場"
+    },
+    {
+      "id": "old-god",
+      "name": "傲世战神／凌霜雪姬",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2021-12-07",
+      "end": "2021-12-15",
+      "source": "old2021ice",
+      "unit": "水晶球",
+      "price": 10,
+      "units": 3,
+      "pity": null,
+      "notes": "舊池每次消耗3個水晶球"
+    },
+    {
+      "id": "old-ice",
+      "name": "冰之圆舞曲",
+      "cat": "服飾",
+      "mode": "鴻運寶箱",
+      "kind": "返場",
+      "start": "2021-12-11",
+      "end": "2021-12-17",
+      "source": "old2021ice",
+      "unit": "鴻運寶箱",
+      "price": 25,
+      "units": 1,
+      "pity": 179,
+      "notes": "當次公告全套最多179箱；原價4475鑽。未來返場規則可能不同。"
+    },
+    {
+      "id": "v4hist-10",
+      "name": "S-裁决者",
+      "cat": "賽車",
+      "mode": "工坊",
+      "kind": "返場",
+      "start": "2024-02-03",
+      "end": "2024-02-11",
+      "source": "xiaomi24",
+      "unit": "橙光能源",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "debut-suits",
+      "name": "鸣剑·曳影／青丘·九尾",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "首發",
+      "start": "2024-12-06",
+      "end": "2025-01-12",
+      "unit": "水晶球",
+      "price": 10,
+      "units": 3,
+      "source": "collab24",
+      "notes": "2024年聯動首發紀錄。",
+      "pity": null,
+      "image": "https://img1.ali213.net/glpic/2024/12/03/584_2024120341454589.jpg",
+      "imageSource": "collabimg",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
+    },
+    {
+      "id": "debut-fox",
+      "name": "九尾狐灵",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "首發",
+      "start": "2024-12-07",
+      "end": "2025-01-31",
+      "unit": "幻境能量",
+      "price": 10,
+      "units": 2,
+      "source": "collab24",
+      "notes": "2024年聯動首發紀錄。",
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679891/GojE4lgmra.1080x629.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
+    },
+    {
+      "id": "debut-sword",
+      "name": "剑芯·曳影",
+      "cat": "賽車",
+      "mode": "工坊",
+      "kind": "首發",
+      "start": "2024-12-07",
+      "end": "2025-01-31",
+      "unit": "橙光能源",
+      "price": 30,
+      "units": null,
+      "source": "collab24",
+      "notes": "2024年聯動首發紀錄。",
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679900/E0xRptWluh.1080x608.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
+    },
+    {
+      "id": "debut-seat",
+      "name": "狐魅仙灵",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "首發",
+      "start": "2024-12-08",
+      "end": "2025-01-12",
+      "unit": "摘星幣",
+      "price": 10,
+      "units": 3,
+      "source": "collab24",
+      "notes": "2024年聯動首發紀錄。",
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679909/W0GfLuZmdD.1000x640.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
+    },
+    {
+      "id": "v3hist-11",
+      "name": "永夜之吻",
+      "cat": "服飾",
+      "mode": "星月轉盤",
+      "kind": "返場",
+      "start": "2025-02-03",
+      "end": "2025-02-09",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "histauto-5a946ca438aa81128b",
+      "name": "多款A车返场时空梦工厂",
+      "cat": "賽車",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-02-04",
+      "end": "2025-02-09",
+      "source": "history-df8c0b20bce709b5a9",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-8200587a028ad4c608",
+      "name": "多款魔法套装返场幸运转转乐",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-02-04",
+      "end": "2025-02-09",
+      "source": "history-df8c0b20bce709b5a9",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-4ffb364ca7f6590f5e",
+      "name": "T车「奥莉娜」携多款皮肤限时返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-02-05",
+      "end": "2025-02-16",
+      "source": "history-df8c0b20bce709b5a9",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-10",
+      "name": "奥莉娜",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2025-02-05",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-13",
+      "name": "探梦精灵",
+      "cat": "寵物",
+      "mode": "寵物秘境",
+      "kind": "返場",
+      "start": "2025-02-05",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-12",
+      "name": "童梦幻想",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2025-02-06",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-5",
+      "name": "序列未来LYR",
+      "cat": "機甲",
+      "mode": "未確認",
+      "kind": "返場",
+      "start": "2025-02-08",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-6",
+      "name": "穹梦韶宇",
+      "cat": "服飾",
+      "mode": "閃耀星盤",
+      "kind": "返場",
+      "start": "2025-02-08",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-7",
+      "name": "虎跃乾坤",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2025-02-09",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-8",
+      "name": "星河入梦",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2025-02-09",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-9",
+      "name": "金虎献瑞",
+      "cat": "座椅",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2025-02-09",
+      "end": "2025-02-16",
+      "source": "hist25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "auto-54e3f563200cab4e0d",
+      "name": "多款魔法套装返场",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-04-25",
+      "end": "2025-05-05",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-d14596813f4d0ff8f1",
+      "name": "幻生套装光冥颂诗限时返场",
+      "cat": "服飾",
+      "mode": "幻生",
+      "kind": "返場",
+      "start": "2025-04-25",
+      "end": "2025-05-05",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-5",
+      "name": "光冥颂诗·璨夜",
+      "cat": "服飾",
+      "mode": "琳琅珍寶",
+      "kind": "返場",
+      "start": "2025-04-25",
+      "end": "2025-05-05",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "auto-102f6fb048ba329eba",
+      "name": "宠物玄火之神返场&皮肤限时8折",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-04-26",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-90aff98e984c40b712",
+      "name": "S联赛A车S-霆光携皮肤返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-04-26",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-f4083ef1231e7565f8",
+      "name": "A车S-霆光携皮肤返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-04-26",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-4",
+      "name": "S-霆光",
+      "cat": "賽車",
+      "mode": "霆光工坊",
+      "kind": "返場",
+      "start": "2025-04-26",
+      "end": "2025-05-11",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "auto-ab49b4e0bc92b93bff",
+      "name": "暖棕之恋套装返场新补给",
+      "cat": "服飾",
+      "mode": "新補給",
+      "kind": "返場",
+      "start": "2025-04-30",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-aefc6d87c8fa09f82a",
+      "name": "动作套装彼岸繁花返场",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-04-30",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-c97d2ba242c65ce922",
+      "name": "暖棕之恋套装限时返场新补给",
+      "cat": "服飾",
+      "mode": "新補給",
+      "kind": "返場",
+      "start": "2025-04-30",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-0",
+      "name": "墨影青龙",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2025-05-03",
+      "end": "2025-05-11",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "v4hist-2",
+      "name": "火狱龙息",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2025-05-03",
+      "end": "2025-05-11",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/SCKeYsbsApvzwym.png!a-3-854x.png",
+      "imageSource": "may5",
+      "imageNote": "歷史公告原圖"
+    },
+    {
+      "id": "auto-509354bb18ec044ca8",
+      "name": "多款点券A车限时返场",
+      "cat": "賽車",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-04",
+      "end": "2025-05-29",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-82b36d665ee4af2057",
+      "name": "A车S-月影携多款皮肤限时返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-04",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-b6aa22f77e86ac5d50",
+      "name": "S联赛A车S-月影携多款皮肤限时返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-04",
+      "end": "2025-05-11",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-bb805592f9ec99534d",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-1",
+      "name": "S-月影",
+      "cat": "賽車",
+      "mode": "月影工坊",
+      "kind": "返場",
+      "start": "2025-05-04",
+      "end": "2025-05-11",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "v4hist-3",
+      "name": "瑞泽祥麟",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2025-05-04",
+      "end": "2025-05-11",
+      "source": "may5",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "auto-33d181b3c77cf68750",
+      "name": "动作套装蓝焰离歌返场",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-07",
+      "end": "2025-05-13",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-3fb8217cbb5004519a",
+      "name": "A车S-冰魄携多款皮肤返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-10",
+      "end": "2025-05-18",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-e71ce5ecdb952c667f",
+      "name": "魔法套装清梦缱绻返场",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-11",
+      "end": "2025-05-18",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-db091f04965675b995",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-bd318057a1e9de9927",
+      "name": "自带背景动作套装夜色缱绻返场商城",
+      "cat": "服飾",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-14",
+      "end": "2025-05-20",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-b20aef60ec4211f3a1",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-7",
+      "name": "白日梦昼／红梦恋曲",
+      "cat": "服飾",
+      "mode": "星願寶盒",
+      "kind": "返場",
+      "start": "2025-05-14",
+      "end": "2025-05-20",
+      "source": "may13",
+      "unit": "星願水晶",
+      "price": 10,
+      "units": null,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/kXgTUVbsBeqlvqF.png!a-3-854x.png",
+      "imageSource": "may13",
+      "imageNote": "歷史公告原圖"
+    },
+    {
+      "id": "v4hist-6",
+      "name": "今生不渝",
+      "cat": "服飾",
+      "mode": "星月轉盤",
+      "kind": "返場",
+      "start": "2025-05-16",
+      "end": "2025-05-25",
+      "source": "may13",
+      "unit": "水晶球",
+      "price": 10,
+      "units": 3,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/ecIEvWbsBeqlvnA.png!a-3-854x.png",
+      "imageSource": "may13",
+      "imageNote": "歷史公告原圖"
+    },
+    {
+      "id": "auto-ab6db2b743a44d52c7",
+      "name": "赛车皮肤粉喵雷诺 誓约限时返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2025-05-17",
+      "end": "2025-05-25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-b20aef60ec4211f3a1",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-ac651a002293a092d3",
+      "name": "A车粉喵雷诺携皮肤限时返场",
+      "cat": "皮膚",
+      "mode": "星夢祈願",
+      "kind": "返場",
+      "start": "2025-05-17",
+      "end": "2025-05-25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-b20aef60ec4211f3a1",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-9",
+      "name": "冰晶独角兽",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2025-05-17",
+      "end": "2025-05-25",
+      "source": "may13",
+      "unit": "幻境能量",
+      "price": 10,
+      "units": 2,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。"
+    },
+    {
+      "id": "auto-8055d99f0898d637e8",
+      "name": "骑宠冰晶独角兽限时返场",
+      "cat": "騎寵",
+      "mode": "新補給",
+      "kind": "返場",
+      "start": "2025-05-18",
+      "end": "2025-05-25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-b20aef60ec4211f3a1",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "auto-cd048cc2115470adae",
+      "name": "双人座椅云中梦限时回归",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "活動",
+      "start": "2025-05-18",
+      "end": "2025-05-25",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "source": "cross-b20aef60ec4211f3a1",
+      "notes": "原文具備活動日期；價格及保底未獨立核對。"
+    },
+    {
+      "id": "v4hist-8",
+      "name": "云中梦",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2025-05-18",
+      "end": "2025-05-25",
+      "source": "may13",
+      "unit": "摘星幣",
+      "price": 10,
+      "units": 3,
+      "pity": null,
+      "notes": "歷史公告；不代表當期價格或保底。",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/NzAuFHbsBeqluib.png!a-3-854x.png",
+      "imageSource": "may13",
+      "imageNote": "歷史公告原圖"
+    },
+    {
+      "id": "histauto-7e42387b9a02c826a5",
+      "name": "返场时间",
+      "cat": "其他",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-09-25",
+      "end": "2026-10-08",
+      "source": "history-1061cc4465a99e256f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-3",
+      "name": "千里青韵",
+      "cat": "服飾",
+      "mode": "星月轉盤",
+      "kind": "返場",
+      "start": "2026-09-25",
+      "end": "2026-10-07",
+      "source": "hist26",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/LojmSfbuebdACox.png",
+      "imageSource": "hist26"
+    },
+    {
+      "id": "histauto-1818430782ff1035fe",
+      "name": "返场时间",
+      "cat": "其他",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-09-26",
+      "end": "2026-10-07",
+      "source": "history-1061cc4465a99e256f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-2",
+      "name": "云旌",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2026-09-26",
+      "end": "2026-10-07",
+      "source": "hist26",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/JdBQuNbuebdACox.png",
+      "imageSource": "hist26"
+    },
+    {
+      "id": "v3hist-4",
+      "name": "琼华仙驹",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2026-09-26",
+      "end": "2026-10-07",
+      "source": "hist26",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/SWDknzbuebdACko.png",
+      "imageSource": "hist26"
+    },
+    {
+      "id": "histauto-bf241e1fefd9ae077c",
+      "name": "返场时间",
+      "cat": "其他",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "source": "history-1061cc4465a99e256f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
       "id": "auto-abeb23c27abcf93965",
       "name": "双色幻生套装「花落鸣莺」寻宝首发",
       "cat": "服飾",
@@ -15,6 +930,55 @@
       "pity": null,
       "source": "archive-7638183ac629492c4a",
       "notes": "自動收錄；價格、保底及活動細則請核對原文。"
+    },
+    {
+      "id": "histauto-2162531478a8498a41",
+      "name": "返场时间",
+      "cat": "其他",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-10-04",
+      "end": "2026-10-18",
+      "source": "history-1061cc4465a99e256f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-0",
+      "name": "枢米尔",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2026-10-04",
+      "end": "2026-10-18",
+      "source": "hist26",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/nVUiDFbuebdACkt.png",
+      "imageSource": "hist26"
+    },
+    {
+      "id": "v3hist-1",
+      "name": "幻彩灵蝶",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2026-10-04",
+      "end": "2026-10-18",
+      "source": "hist26",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/CAbsqgbuebdACof.png",
+      "imageSource": "hist26"
     },
     {
       "id": "auto-025e3e99c64db2d7a5",
@@ -99,8 +1063,8 @@
       "kind": "返場",
       "start": "2026-11-30",
       "end": "2026-12-20",
-      "unit": "",
-      "price": null,
+      "unit": "禮包券",
+      "price": 100,
       "units": null,
       "pity": null,
       "source": "dec1",
@@ -134,7 +1098,7 @@
       "units": null,
       "pity": null,
       "source": "dec1",
-      "notes": "完成指定任務取得抽獎機會，40抽從備選中選一輛。非付費保底。"
+      "notes": "40次任務抽獎可選永久A車；不是付費池。"
     },
     {
       "id": "snow",
@@ -159,12 +1123,72 @@
       "kind": "返場",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "unit": "",
-      "price": null,
+      "unit": "紫電能源",
+      "price": 300,
       "units": null,
       "pity": null,
       "source": "dec1",
       "notes": "使用紫電能源，300點券/個；每抽消耗未核實。"
+    },
+    {
+      "id": "histauto-566ed1eb4bd939416d",
+      "name": "双人座椅虹之心限时返场",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-17",
+      "name": "L-苍狼之耀",
+      "cat": "賽車",
+      "mode": "工坊",
+      "kind": "返場",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-18",
+      "name": "皓月霜华",
+      "cat": "服飾",
+      "mode": "魔法衣櫥",
+      "kind": "返場",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
+    },
+    {
+      "id": "v3hist-20",
+      "name": "虹之心",
+      "cat": "座椅",
+      "mode": "摘星閣",
+      "kind": "返場",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
     },
     {
       "id": "dream",
@@ -179,7 +1203,150 @@
       "units": null,
       "source": "17173",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/asjMjRbuixzlzrA.png",
+      "imageSource": "17173"
+    },
+    {
+      "id": "histauto-a5e5e2dd3dbe7a1bd8",
+      "name": "传说级骑宠皮肤帝皇魂狮 赤火返场",
+      "cat": "皮膚",
+      "mode": "星願寶盒",
+      "kind": "返場",
+      "start": "2026-12-04",
+      "end": "2027-01-10",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-55f94a336059385aee",
+      "name": "01机甲赛车云旌限时返场",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-9c1a4ed187ae75d240",
+      "name": "02机甲皮肤云旌 金阙聚财限时返场",
+      "cat": "機甲",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-a7d46c47f75347fd6d",
+      "name": "传说级骑宠皮肤帝皇魂狮 赤火返场",
+      "cat": "皮膚",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "histauto-bd62ed102698c0fc6c",
+      "name": "03机甲皮肤云旌 吕布限时返场",
+      "cat": "機甲",
+      "mode": "活動",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "history-768deda6faef32fb6f",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "歷史媒體轉載；詳細獎池與圖片請看原文。"
+    },
+    {
+      "id": "v3hist-14",
+      "name": "云旌",
+      "cat": "機甲",
+      "mode": "機甲珍寶",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WySHUmbuixzlzpi.png",
+      "imageSource": "decweek"
+    },
+    {
+      "id": "v3hist-15",
+      "name": "鸢尾迷情",
+      "cat": "服飾",
+      "mode": "星月轉盤",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WeMHhgbuixzlzsk.png",
+      "imageSource": "decweek"
+    },
+    {
+      "id": "v3hist-16",
+      "name": "琼华仙驹",
+      "cat": "騎寵",
+      "mode": "騎寵幻境",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": "",
+      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/sUoxCmbuixzlAuv.png",
+      "imageSource": "decweek"
+    },
+    {
+      "id": "v3hist-19",
+      "name": "羽落花嫁",
+      "cat": "服飾",
+      "mode": "星願寶盒",
+      "kind": "返場",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "source": "decweek",
+      "unit": "",
+      "price": null,
+      "units": null,
+      "pity": null,
+      "notes": ""
     },
     {
       "id": "blue",
@@ -208,7 +1375,7 @@
       "price": null,
       "units": null,
       "source": "archive",
-      "notes": "開通及累登活動；以遊戲內顯示為準。",
+      "notes": "1元開通並累登7天領單性別；另付3元可領另一性別。",
       "pity": null
     },
     {
@@ -239,7 +1406,10 @@
       "units": 2,
       "source": "archive",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679891/GojE4lgmra.1080x629.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
     },
     {
       "id": "seat",
@@ -254,7 +1424,10 @@
       "units": 3,
       "source": "archive",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679909/W0GfLuZmdD.1000x640.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
     },
     {
       "id": "suits",
@@ -269,7 +1442,10 @@
       "units": 3,
       "source": "archive",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://img1.ali213.net/glpic/2024/12/03/584_2024120341454589.jpg",
+      "imageSource": "collabimg",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
     },
     {
       "id": "sword",
@@ -284,7 +1460,10 @@
       "units": null,
       "source": "archive",
       "notes": "A 車；充能及抽取規則以遊戲內為準。",
-      "pity": null
+      "pity": null,
+      "image": "https://fs.img4399.com/bbs/202412/3/2024004679900/E0xRptWluh.1080x608.png~740x0",
+      "imageSource": "collab24",
+      "imageNote": "2024首發外觀圖，非本期活動海報"
     },
     {
       "id": "ink",
@@ -314,7 +1493,9 @@
       "units": null,
       "source": "archive",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://patchwiki.biligame.com/images/qqspeed/c/c3/thkl4btbo0020v3g00s8vo0vn9o6cl0.png",
+      "imageSource": "poolwiki"
     },
     {
       "id": "cloudskin",
@@ -329,7 +1510,9 @@
       "units": null,
       "source": "archive",
       "notes": "",
-      "pity": null
+      "pity": null,
+      "image": "https://patchwiki.biligame.com/images/qqspeed/e/e2/hb1s0d040y81ctfgqrinqexqjcipvx5.png",
+      "imageSource": "poolwiki"
     },
     {
       "id": "pet",
@@ -458,11 +1641,149 @@
       "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
       "level": "官方轉述",
       "date": ""
+    },
+    "poolwiki": {
+      "name": "QQ飛車手遊 BWIKI 獎池資料",
+      "url": "https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE",
+      "level": "玩家歷史整理",
+      "date": ""
+    },
+    "hist26": {
+      "name": "2026年10月返場合集",
+      "url": "https://news.17173.com/content/10032026/224905135.shtml",
+      "date": "2026-10-03",
+      "level": "媒體轉載"
+    },
+    "hist25": {
+      "name": "2025年2月返場合集",
+      "url": "https://news.17173.com/content/02082025/203027210.shtml",
+      "date": "2025-02-08",
+      "level": "媒體轉載"
+    },
+    "decweek": {
+      "name": "2026年12月1日活動速遞",
+      "url": "https://news.17173.com/content/12012026/111125134.shtml",
+      "date": "2026-12-01",
+      "level": "媒體轉載"
+    },
+    "collab24": {
+      "name": "2024年王者聯動首發公告",
+      "url": "https://bbs.4399.cn/thread-view-tid-47255844",
+      "date": "2024-12-03",
+      "level": "媒體轉載"
+    },
+    "collabimg": {
+      "name": "王者聯動外觀圖",
+      "url": "https://m.ali213.net/news/gl2412/1565863.html",
+      "date": "2024-12-03",
+      "level": "媒體整理"
+    },
+    "may5": {
+      "name": "2025年5月返場合集",
+      "url": "https://news.17173.com/content/05052025/153304548.shtml",
+      "date": "2025-05-05",
+      "level": "媒體轉述"
+    },
+    "may13": {
+      "name": "2025年5月活動速遞",
+      "url": "https://news.17173.com/content/05132025/174203265.shtml",
+      "date": "2025-05-13",
+      "level": "媒體轉述"
+    },
+    "xiaomi24": {
+      "name": "小米遊戲・裁決者返場",
+      "url": "https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100",
+      "date": "2024-02-01",
+      "level": "媒體轉述"
+    },
+    "old2020a": {
+      "name": "人氣A車及套裝返場",
+      "date": "2020-01-13",
+      "url": "https://news.17173.com/z/qqfcsy/content/01132020/232353074.shtml",
+      "level": "媒體轉述"
+    },
+    "old2019vote": {
+      "name": "兩周年返場投票結果",
+      "date": "2019-12-20",
+      "url": "https://news.17173.com/z/qqfcsy/content/12202019/193153397.shtml",
+      "level": "媒體轉述"
+    },
+    "old2021ice": {
+      "name": "魔法與動作套裝返場",
+      "date": "2021-12-10",
+      "url": "https://news.17173.com/z/qqfcsy/content/12102021/154158181.shtml",
+      "level": "官方轉載"
+    },
+    "ann40": {
+      "name": "九周年40抽永久A車",
+      "date": "2026-12-02",
+      "url": "https://news.17173.com/content/12022026/174224160.shtml",
+      "level": "媒體轉述"
+    },
+    "history-df8c0b20bce709b5a9": {
+      "name": "手遊歷史返場報導",
+      "url": "https://news.17173.com/content/02082025/203027210.shtml",
+      "level": "媒體轉載",
+      "date": ""
+    },
+    "history-1061cc4465a99e256f": {
+      "name": "手遊歷史返場報導",
+      "url": "https://news.17173.com/content/10032026/224905135.shtml",
+      "level": "媒體轉載",
+      "date": ""
+    },
+    "history-768deda6faef32fb6f": {
+      "name": "手遊歷史返場報導",
+      "url": "https://news.17173.com/content/12012026/111125134.shtml",
+      "level": "媒體轉載",
+      "date": ""
+    },
+    "cross-bb805592f9ec99534d": {
+      "name": "17173・《QQ飞车手游》返场速递！你要的返场好物已打包投喂，快来拆封查收~",
+      "url": "https://news.17173.com/content/05052025/153304548.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-05"
+    },
+    "cross-c45bad15f2925382f4": {
+      "name": "新浪微博・12 月飞车返场预告：魔法套装与机甲珍宝|QQ 飞车手游|佛系明珠|皓月霜华|星愿宝盒|云旌_新浪新闻",
+      "url": "https://www.sina.cn/news/detail/5370922610463765.html",
+      "level": "佛系明珠爆料",
+      "date": ""
+    },
+    "cross-be1460cfe61884dc05": {
+      "name": "小米遊戲・手游日报0203：QQ飞车手游裁决者返场；光与夜之恋限时复刻活动开启",
+      "url": "https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100",
+      "level": "媒體轉述",
+      "date": ""
+    },
+    "cross-a12c0dcbb636bdf088": {
+      "name": "BWIKI・云逍",
+      "url": "https://wiki.biligame.com/qqspeed/%E4%BA%91%E9%80%8D",
+      "level": "玩家資料／待核對",
+      "date": "2025-10-05"
+    },
+    "cross-b20aef60ec4211f3a1": {
+      "name": "17173・《QQ飞车手游》本周活动速递|霓虹旋律套装上新！A车粉喵雷诺携皮肤返场～",
+      "url": "https://news.17173.com/content/05132025/174203265.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-13"
+    },
+    "cross-d4007165b2018a5525": {
+      "name": "BWIKI・奖池数据",
+      "url": "https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE",
+      "level": "玩家資料／待核對",
+      "date": "2025-03-18"
+    },
+    "cross-db091f04965675b995": {
+      "name": "17173・《QQ飞车手游》喂，你的返场清单掉了！",
+      "url": "https://news.17173.com/content/05102025/173004708.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-10"
     }
   },
   "platform": "cn-mobile",
   "sync": {
-    "checkedAt": "2026-12-17T02:48:07+08:00",
+    "checkedAt": "2026-12-17T03:30:11+08:00",
     "sources": {
       "活動檔案": {
         "ok": true,
@@ -475,11 +1796,353 @@
       "手遊官方": {
         "ok": false,
         "count": 0
+      },
+      "歷史返場搜尋": {
+        "ok": true,
+        "count": 29,
+        "attempted": 3,
+        "year": 2021
+      },
+      "跨站・Bing": {
+        "ok": true,
+        "count": 50,
+        "queries": 5,
+        "failed": 0
+      },
+      "跨站・DuckDuckGo": {
+        "ok": false,
+        "count": 0,
+        "queries": 5,
+        "failed": 5
+      },
+      "跨站・17173": {
+        "ok": true,
+        "count": 3,
+        "checked": 3,
+        "failed": 0
+      },
+      "跨站・新浪微博": {
+        "ok": true,
+        "count": 1,
+        "checked": 1,
+        "failed": 0
+      },
+      "跨站・小米遊戲": {
+        "ok": true,
+        "count": 1,
+        "checked": 1,
+        "failed": 0
+      },
+      "跨站・抖音": {
+        "ok": true,
+        "count": 0,
+        "checked": 1,
+        "failed": 0
+      },
+      "跨站・BWIKI": {
+        "ok": true,
+        "count": 2,
+        "checked": 2,
+        "failed": 0
       }
     },
     "platform": "cn-mobile"
   },
   "news": [
+    {
+      "id": "seed-poolwiki",
+      "title": "QQ飛車手遊 BWIKI 獎池資料",
+      "url": "https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE",
+      "level": "玩家歷史整理",
+      "date": ""
+    },
+    {
+      "id": "cross-c45bad15f2925382f4",
+      "title": "12 月飞车返场预告：魔法套装与机甲珍宝|QQ 飞车手游|佛系明珠|皓月霜华|星愿宝盒|云旌_新浪新闻",
+      "url": "https://www.sina.cn/news/detail/5370922610463765.html",
+      "level": "佛系明珠爆料",
+      "date": ""
+    },
+    {
+      "id": "cross-be1460cfe61884dc05",
+      "title": "手游日报0203：QQ飞车手游裁决者返场；光与夜之恋限时复刻活动开启",
+      "url": "https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100",
+      "level": "媒體轉述",
+      "date": ""
+    },
+    {
+      "id": "archive-79bc729a45da454593",
+      "title": "不删档测试（公测）开启",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2017-12-27"
+    },
+    {
+      "id": "seed-xiaomi24",
+      "title": "小米遊戲・裁決者返場",
+      "url": "https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100",
+      "level": "媒體轉述",
+      "date": "2024-02-01"
+    },
+    {
+      "id": "seed-hist25",
+      "title": "2025年2月返場合集",
+      "url": "https://news.17173.com/content/02082025/203027210.shtml",
+      "level": "媒體轉載",
+      "date": "2025-02-08"
+    },
+    {
+      "id": "cross-d4007165b2018a5525",
+      "title": "奖池数据",
+      "url": "https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE",
+      "level": "玩家資料／待核對",
+      "date": "2025-03-18"
+    },
+    {
+      "id": "seed-may5",
+      "title": "2025年5月返場合集",
+      "url": "https://news.17173.com/content/05052025/153304548.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-05"
+    },
+    {
+      "id": "cross-bb805592f9ec99534d",
+      "title": "《QQ飞车手游》返场速递！你要的返场好物已打包投喂，快来拆封查收~",
+      "url": "https://news.17173.com/content/05052025/153304548.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-05"
+    },
+    {
+      "id": "cross-db091f04965675b995",
+      "title": "《QQ飞车手游》喂，你的返场清单掉了！",
+      "url": "https://news.17173.com/content/05102025/173004708.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-10"
+    },
+    {
+      "id": "seed-may13",
+      "title": "2025年5月活動速遞",
+      "url": "https://news.17173.com/content/05132025/174203265.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-13"
+    },
+    {
+      "id": "cross-b20aef60ec4211f3a1",
+      "title": "《QQ飞车手游》本周活动速递|霓虹旋律套装上新！A车粉喵雷诺携皮肤返场～",
+      "url": "https://news.17173.com/content/05132025/174203265.shtml",
+      "level": "媒體轉述",
+      "date": "2025-05-13"
+    },
+    {
+      "id": "cross-a12c0dcbb636bdf088",
+      "title": "云逍",
+      "url": "https://wiki.biligame.com/qqspeed/%E4%BA%91%E9%80%8D",
+      "level": "玩家資料／待核對",
+      "date": "2025-10-05"
+    },
+    {
+      "id": "archive-61a6c7b569438d5b83",
+      "title": "S51 赛季「马力全开」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "archive-5e1c22dba6b674e2cc",
+      "title": "S51 赛季「马力全开」开启",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "archive-b72a7d64f1af326f76",
+      "title": "暑期大版本「星穹竞速季」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "archive-757a7b7a581a4cd93b",
+      "title": "暑期大版本「星穹竞速季」全服推送",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "archive-da5c75530cf56f8628",
+      "title": "S54 赛季「奇遇暹游」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "archive-39ad48798ae27e3c0c",
+      "title": "S54 赛季「奇遇暹游」开启，「暗夜逃生」玩法与新版本同步上线",
+      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18836871",
+      "level": "官方轉述",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "archive-ea3f19cdf28a740072",
+      "title": "全新版本爆料①：S 联赛秋季赛 / 清新福建 / 幻生套装",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "archive-69dc43a53cd546037c",
+      "title": "2026 年 S 联赛秋季赛（决赛 / 秋决赛段）",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "archive-5db2cd697bbd051e7d",
+      "title": "2026 年 S 联赛秋季赛正式开赛",
+      "url": "https://speedm.qq.com/gicp/news/222/18861795.html",
+      "level": "官方轉述",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "archive-d7236548dc55dcaf3a",
+      "title": "清新福建版本「八闽山海」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "archive-c90f0c4b9c1da70ed3",
+      "title": "清新福建版本「八闽山海」上线（福建文旅联动）",
+      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18865096",
+      "level": "官方轉述",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "archive-8998dd6d52cedc1f52",
+      "title": "第十三届赛事 · 全民娱乐趣味赛",
+      "url": "https://speedm.qq.com/main.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "archive-78311ee4e0db483894",
+      "title": "第十三届赛事 · 全民娱乐趣味赛正式开启",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "archive-7638183ac629492c4a",
+      "title": "双色幻生套装「花落鸣莺」寻宝首发",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "archive-06f785195742adf7c1",
+      "title": "全新双色幻生套装「花落鸣莺」寻宝首发，双节好礼同步",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "seed-hist26",
+      "title": "2026年10月返場合集",
+      "url": "https://news.17173.com/content/10032026/224905135.shtml",
+      "level": "媒體轉載",
+      "date": "2026-10-03"
+    },
+    {
+      "id": "archive-b24260921f91e0b32d",
+      "title": "版本主题季「繁花比翼」",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "archive-713aace59081cb6af4",
+      "title": "S55 赛季「繁花比翼」开启，图池与玩法更新",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "level": "官方轉述",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "archive-648d22fc60ed4382ab",
+      "title": "点券许愿池上新：冰绒初雪 / 音浪甜心 / 绵云绒心 / 喵呜吐司",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "archive-c80f83d32f2ffdcd03",
+      "title": "全新骑宠「金焰圣狮」11 月 14 日首发，骑宠幻境抽取",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "archive-3b2bdbbded0a69d14b",
+      "title": "暖冬心绪套装（累计登录领取）",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "archive-236dcd6723e8f45f8d",
+      "title": "两款点券 A 车限时返场：科技先锋 / 赤焰骑士",
+      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "level": "官方轉述",
+      "date": "2026-11-07"
+    },
+    {
+      "id": "archive-a1faff5a9c90ffd03d",
+      "title": "S联赛秋季赛·秋决主题活动 + 点券 A 车金刃黄蜂限时返场",
+      "url": "https://news.qq.com/rain/a/20261110A0F20700",
+      "level": "官方轉述",
+      "date": "2026-11-10"
+    },
+    {
+      "id": "archive-89716f2a70ddac9fc8",
+      "title": "官方确认 11 月 19 日更新版本，「新版本爆料①」已发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_f18df46a426501001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-11"
+    },
+    {
+      "id": "archive-59c86c4792c8d73049",
+      "title": "全新骑宠「金焰圣狮」骑宠幻境首发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-14"
+    },
+    {
+      "id": "archive-e15ad8ffd6d66fd814",
+      "title": "9 周年福利 12 月 24 日起，官方确认老友 A 车/皮肤/1000 钻石免费送",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_e6ec026bbace05001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "archive-9fafdfaa35d4b6af9a",
+      "title": "9 周年「9 爱玩」动态爆料已发，细则官方称还在整理",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_9cad026b41ba02001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "archive-b4bb43cbc0aab79984",
+      "title": "官方「本周活动速递」：薄霜静夜动作套装上新，霜白礼契套装首发",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_a845046b96450e001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "archive-72a553001a23e493c2",
+      "title": "点券 A 车 极夜幽冥 携套装限时返场（点券寻宝 · 礼包）",
+      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
+      "level": "官方轉述",
+      "date": "2026-11-30"
+    },
     {
       "id": "archive-7f0f894d608b77813f",
       "title": "40 抽必得永久 A 车活动限时回归",
@@ -502,109 +2165,60 @@
       "date": "2026-12-01"
     },
     {
-      "id": "archive-72a553001a23e493c2",
-      "title": "点券 A 车 极夜幽冥 携套装限时返场（点券寻宝 · 礼包）",
+      "id": "archive-f634d2ec5cd87c597a",
+      "title": "9 周年福利第一弹：40 抽必得永久 A 车 12/1–1/24，雪色幻想套装、两款点券 A 车返场同期上线",
       "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
       "level": "官方轉述",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "id": "archive-59c86c4792c8d73049",
-      "title": "全新骑宠「金焰圣狮」骑宠幻境首发",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
+      "id": "archive-5952ec7bc5c5860cc2",
+      "title": "兰博基尼Veneno 周年限定特性 12/24–2027/3/3 限时开启，官方称全民免费开",
+      "url": "https://www.bilibili.com/video/BV1FVkszfEfi",
       "level": "官方轉述",
-      "date": "2026-11-14"
+      "date": "2026-12-04"
     },
     {
-      "id": "archive-d7236548dc55dcaf3a",
-      "title": "清新福建版本「八闽山海」",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "id": "archive-363211eded74b23313",
+      "title": "「T-云旌」阿尔法机甲携三国系列皮肤「云旌 吕布」限时返场！",
+      "url": "https://www.bilibili.com/video/BV1KAksziEML",
       "level": "官方轉述",
-      "date": "2026-09-17"
+      "date": "2026-12-05"
     },
     {
-      "id": "archive-69dc43a53cd546037c",
-      "title": "2026 年 S 联赛秋季赛（决赛 / 秋决赛段）",
-      "url": "https://speedm.qq.com/main.shtml",
+      "id": "archive-e51f46575cac56733e",
+      "title": "全新魔法套装「蓝泪星冕」曝光！",
+      "url": "https://www.bilibili.com/video/BV1GQCuzrEmo",
       "level": "官方轉述",
-      "date": "2026-09-16"
+      "date": "2026-12-06"
     },
     {
-      "id": "archive-b24260921f91e0b32d",
-      "title": "版本主题季「繁花比翼」",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
+      "id": "archive-2828b06d52b33c1d64",
+      "title": "KFC炸鸡×TiMi 金牌试吃员小橘子已上线！",
+      "url": "https://www.bilibili.com/video/BV1KtCFzTEhH",
       "level": "官方轉述",
-      "date": "2026-10-22"
+      "date": "2026-12-08"
     },
     {
-      "id": "archive-648d22fc60ed4382ab",
-      "title": "点券许愿池上新：冰绒初雪 / 音浪甜心 / 绵云绒心 / 喵呜吐司",
-      "url": "https://news.qq.com/rain/a/20261104A029N400",
-      "level": "官方轉述",
-      "date": "2026-10-30"
+      "id": "seed-blue",
+      "title": "佛系明珠・星月轉盤預告",
+      "url": "https://www.sina.cn/news/detail/5373557472760075.html",
+      "level": "玩家爆料",
+      "date": "2026-12-08"
     },
     {
-      "id": "archive-236dcd6723e8f45f8d",
-      "title": "两款点券 A 车限时返场：科技先锋 / 赤焰骑士",
-      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "id": "archive-7b1251a72bcd7ef916",
+      "title": "部分系统概率公示说明（第245期）——官网新闻页发布，正文为官方原图，本站只登记索引",
+      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/28531/m19689/202612/994334.shtml",
       "level": "官方轉述",
-      "date": "2026-11-07"
+      "date": "2026-12-10"
     },
     {
-      "id": "archive-3b2bdbbded0a69d14b",
-      "title": "暖冬心绪套装（累计登录领取）",
-      "url": "https://news.qq.com/rain/a/20261104A029N400",
+      "id": "archive-3feccc20619c4a952d",
+      "title": "QQ飞车9周年庆典12月24日开幕，官方列出五项内容",
+      "url": "https://www.bilibili.com/video/BV12JywzVEzp",
       "level": "官方轉述",
-      "date": "2026-11-06"
-    },
-    {
-      "id": "archive-a1faff5a9c90ffd03d",
-      "title": "S联赛秋季赛·秋决主题活动 + 点券 A 车金刃黄蜂限时返场",
-      "url": "https://news.qq.com/rain/a/20261110A0F20700",
-      "level": "官方轉述",
-      "date": "2026-11-10"
-    },
-    {
-      "id": "archive-7638183ac629492c4a",
-      "title": "双色幻生套装「花落鸣莺」寻宝首发",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-10-02"
-    },
-    {
-      "id": "archive-8998dd6d52cedc1f52",
-      "title": "第十三届赛事 · 全民娱乐趣味赛",
-      "url": "https://speedm.qq.com/main.shtml",
-      "level": "官方轉述",
-      "date": "2026-09-21"
-    },
-    {
-      "id": "archive-da5c75530cf56f8628",
-      "title": "S54 赛季「奇遇暹游」",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-08-20"
-    },
-    {
-      "id": "archive-b72a7d64f1af326f76",
-      "title": "暑期大版本「星穹竞速季」",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-07-03"
-    },
-    {
-      "id": "archive-61a6c7b569438d5b83",
-      "title": "S51 赛季「马力全开」",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-02-10"
-    },
-    {
-      "id": "archive-79bc729a45da454593",
-      "title": "不删档测试（公测）开启",
-      "url": "https://speedm.qq.com/main.shtml",
-      "level": "官方轉述",
-      "date": "2017-12-27"
+      "date": "2026-12-12"
     },
     {
       "id": "archive-ce5ef0ed42edf62a16",
@@ -621,151 +2235,11 @@
       "date": "2026-12-15"
     },
     {
-      "id": "archive-3feccc20619c4a952d",
-      "title": "QQ飞车9周年庆典12月24日开幕，官方列出五项内容",
-      "url": "https://www.bilibili.com/video/BV12JywzVEzp",
-      "level": "官方轉述",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "archive-7b1251a72bcd7ef916",
-      "title": "部分系统概率公示说明（第245期）——官网新闻页发布，正文为官方原图，本站只登记索引",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/28531/m19689/202612/994334.shtml",
-      "level": "官方轉述",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "archive-2828b06d52b33c1d64",
-      "title": "KFC炸鸡×TiMi 金牌试吃员小橘子已上线！",
-      "url": "https://www.bilibili.com/video/BV1KtCFzTEhH",
-      "level": "官方轉述",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "archive-e51f46575cac56733e",
-      "title": "全新魔法套装「蓝泪星冕」曝光！",
-      "url": "https://www.bilibili.com/video/BV1GQCuzrEmo",
-      "level": "官方轉述",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "archive-363211eded74b23313",
-      "title": "「T-云旌」阿尔法机甲携三国系列皮肤「云旌 吕布」限时返场！",
-      "url": "https://www.bilibili.com/video/BV1KAksziEML",
-      "level": "官方轉述",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "archive-5952ec7bc5c5860cc2",
-      "title": "兰博基尼Veneno 周年限定特性 12/24–2027/3/3 限时开启，官方称全民免费开",
-      "url": "https://www.bilibili.com/video/BV1FVkszfEfi",
-      "level": "官方轉述",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "archive-f634d2ec5cd87c597a",
-      "title": "9 周年福利第一弹：40 抽必得永久 A 车 12/1–1/24，雪色幻想套装、两款点券 A 车返场同期上线",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_00ec0e6b3c3f07001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "archive-b4bb43cbc0aab79984",
-      "title": "官方「本周活动速递」：薄霜静夜动作套装上新，霜白礼契套装首发",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_a845046b96450e001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-11-23"
-    },
-    {
-      "id": "archive-e15ad8ffd6d66fd814",
-      "title": "9 周年福利 12 月 24 日起，官方确认老友 A 车/皮肤/1000 钻石免费送",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_e6ec026bbace05001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "archive-9fafdfaa35d4b6af9a",
-      "title": "9 周年「9 爱玩」动态爆料已发，细则官方称还在整理",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_9cad026b41ba02001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "archive-89716f2a70ddac9fc8",
-      "title": "官方确认 11 月 19 日更新版本，「新版本爆料①」已发",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_f18df46a426501001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-11-11"
-    },
-    {
-      "id": "archive-c80f83d32f2ffdcd03",
-      "title": "全新骑宠「金焰圣狮」11 月 14 日首发，骑宠幻境抽取",
-      "url": "https://pd.qq.com/g/qqspeedm/post/B_2279ec6a43e200001441152186810753240X60",
-      "level": "官方轉述",
-      "date": "2026-11-05"
-    },
-    {
-      "id": "archive-713aace59081cb6af4",
-      "title": "S55 赛季「繁花比翼」开启，图池与玩法更新",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-10-22"
-    },
-    {
-      "id": "archive-06f785195742adf7c1",
-      "title": "全新双色幻生套装「花落鸣莺」寻宝首发，双节好礼同步",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-10-02"
-    },
-    {
-      "id": "archive-78311ee4e0db483894",
-      "title": "第十三届赛事 · 全民娱乐趣味赛正式开启",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-09-21"
-    },
-    {
-      "id": "archive-c90f0c4b9c1da70ed3",
-      "title": "清新福建版本「八闽山海」上线（福建文旅联动）",
-      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18865096",
-      "level": "官方轉述",
-      "date": "2026-09-17"
-    },
-    {
-      "id": "archive-5db2cd697bbd051e7d",
-      "title": "2026 年 S 联赛秋季赛正式开赛",
-      "url": "https://speedm.qq.com/gicp/news/222/18861795.html",
-      "level": "官方轉述",
-      "date": "2026-09-16"
-    },
-    {
-      "id": "archive-ea3f19cdf28a740072",
-      "title": "全新版本爆料①：S 联赛秋季赛 / 清新福建 / 幻生套装",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "archive-39ad48798ae27e3c0c",
-      "title": "S54 赛季「奇遇暹游」开启，「暗夜逃生」玩法与新版本同步上线",
-      "url": "https://speedm.qq.com/web201712/strategy-detail.shtml?newsid=18836871",
-      "level": "官方轉述",
-      "date": "2026-08-20"
-    },
-    {
-      "id": "archive-757a7b7a581a4cd93b",
-      "title": "暑期大版本「星穹竞速季」全服推送",
-      "url": "https://speedm.qq.com/main.shtml",
-      "level": "官方轉述",
-      "date": "2026-07-03"
-    },
-    {
-      "id": "archive-5e1c22dba6b674e2cc",
-      "title": "S51 赛季「马力全开」开启",
-      "url": "https://fcsy.qq.com/webplat/info/news_version3/28528/28529/m19688/list_1.shtml",
-      "level": "官方轉述",
-      "date": "2026-02-10"
+      "id": "seed-fo",
+      "title": "佛系明珠・12/15 爆料",
+      "url": "https://www.sina.cn/news/detail/5376180813302537.html",
+      "level": "玩家爆料",
+      "date": "2026-12-15"
     },
     {
       "id": "archive-2e915721bcbf98b3b6",
@@ -775,5 +2249,261 @@
       "date": "2026-12-16"
     }
   ],
-  "lastActivitySync": "2026-12-17T02:48:07+08:00"
+  "rules": [
+    {
+      "name": "云逍",
+      "mode": "機甲珍寶",
+      "lo": 1080,
+      "hi": 1215,
+      "price": 30,
+      "unit": "機甲源石",
+      "note": "具名歷史消耗區間，不是本期上限。",
+      "source": "poolwiki",
+      "asOf": ""
+    },
+    {
+      "name": "云逍 昭神",
+      "mode": "皮膚召喚",
+      "lo": 765,
+      "hi": 882,
+      "price": 30,
+      "unit": "機甲源石",
+      "note": "具名歷史消耗區間。",
+      "source": "poolwiki",
+      "asOf": ""
+    },
+    {
+      "name": "",
+      "mode": "機甲珍寶",
+      "lo": 1080,
+      "hi": 1125,
+      "price": 30,
+      "unit": "機甲源石",
+      "note": "其他部分機甲舊池參考，不套用至所有車。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "魔法衣櫥",
+      "lo": 675,
+      "hi": 810,
+      "price": 10,
+      "unit": "水晶球",
+      "note": "經典1–20期曾採400幸運值保底；此區間為舊池道具估算，當期需核對。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18",
+      "mechanic": "經典第1–20期：400幸運值（舊池規則）"
+    },
+    {
+      "name": "",
+      "mode": "星月轉盤",
+      "lo": 1026,
+      "hi": 1215,
+      "price": 10,
+      "unit": "水晶球",
+      "note": "舊池單性別套裝參考；曾可用800碎片兌換。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18",
+      "mechanic": "舊池單套兌換：800碎片"
+    },
+    {
+      "name": "",
+      "mode": "星願寶盒",
+      "lo": 225,
+      "hi": 400,
+      "price": 10,
+      "unit": "星願水晶",
+      "note": "舊池單套消耗參考，雙套與不同池另算。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "騎寵幻境",
+      "lo": 850,
+      "hi": 1500,
+      "price": 10,
+      "unit": "幻境能量",
+      "note": "歷史區間；部分池曾可用1350碎片兌換。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18",
+      "mechanic": "部分舊池：1350碎片兌換"
+    },
+    {
+      "name": "",
+      "mode": "寵物秘境",
+      "lo": 90,
+      "hi": 180,
+      "price": 20,
+      "unit": "寵物能量",
+      "note": "歷史消耗參考。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "工坊",
+      "lo": 300,
+      "hi": 380,
+      "price": 30,
+      "unit": "橙光能源",
+      "note": "普通鑽石A車歷史參考，不含聯賽車及皮膚。",
+      "source": "poolwiki",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "點券・工坊",
+      "lo": 320,
+      "hi": 400,
+      "price": 300,
+      "unit": "紫電能源",
+      "note": "普通點券A車歷史區間。",
+      "source": "poolwiki",
+      "currency": "point",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "聯賽車工坊",
+      "lo": 414,
+      "hi": 589,
+      "price": 30,
+      "unit": "橙光能源",
+      "note": "舊池車與皮膚合計；不代表單車。",
+      "source": "poolwiki",
+      "currency": "diamond",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "幻化車間",
+      "lo": 660,
+      "hi": 930,
+      "price": 10,
+      "unit": "專屬獎券",
+      "note": "歷史車輛消耗，曾採800碎片兌換。",
+      "source": "poolwiki",
+      "currency": "diamond",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "寵物蛋",
+      "lo": 90,
+      "hi": 160,
+      "price": 20,
+      "unit": "鑽石寵物蛋",
+      "note": "歷史消耗。",
+      "source": "poolwiki",
+      "currency": "diamond",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "寵物皮膚禮盒",
+      "lo": 80,
+      "hi": 90,
+      "price": 15,
+      "unit": "禮盒",
+      "note": "歷史消耗。",
+      "source": "poolwiki",
+      "currency": "diamond",
+      "asOf": "2025-03-18"
+    },
+    {
+      "name": "",
+      "mode": "星夢祈願",
+      "lo": 950,
+      "hi": 950,
+      "price": 10,
+      "unit": "幻境能量",
+      "note": "部分寵物傳說皮膚歷史消耗約950，非保證。",
+      "source": "poolwiki",
+      "currency": "diamond",
+      "asOf": "2025-03-18"
+    }
+  ],
+  "schemaVersion": 5,
+  "benefits": [
+    {
+      "id": "ann40",
+      "title": "九周年 40 抽永久 A 車",
+      "start": "2026-12-01",
+      "end": "2027-01-24",
+      "goal": 40,
+      "unit": "次",
+      "source": "ann40",
+      "note": "登入並完成指定任務取得抽獎機會；每10抽增加一輛候選車，40抽從4輛候選車選1輛永久A車。非付費保底。"
+    }
+  ],
+  "lastActivitySync": "2026-12-17T03:30:11+08:00",
+  "historyVisited": [
+    "https://news.17173.com/content/02082025/203027210.shtml",
+    "https://news.17173.com/content/10032026/224905135.shtml",
+    "https://news.17173.com/content/12012026/111125134.shtml"
+  ],
+  "crossVisited": {
+    "https://news.17173.com/content/05052025/153304548.shtml": "2026-12-17",
+    "https://www.sina.cn/news/detail/5370922610463765.html": "2026-12-17",
+    "https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100": "2026-12-17",
+    "https://www.douyin.com/video/7714553717432929572": "2026-12-17",
+    "https://wiki.biligame.com/qqspeed/%E4%BA%91%E9%80%8D": "2026-12-17",
+    "https://news.17173.com/content/05132025/174203265.shtml": "2026-12-17",
+    "https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE": "2026-12-17",
+    "https://news.17173.com/content/05102025/173004708.shtml": "2026-12-17"
+  },
+  "crossStats": {
+    "year": 2025,
+    "item": "蓝泪星冕",
+    "queries": 10,
+    "checked": 8,
+    "accepted": 7,
+    "candidateCount": 8,
+    "engines": {
+      "Bing": {
+        "ok": true,
+        "count": 50,
+        "queries": 5,
+        "failed": 0
+      },
+      "DuckDuckGo": {
+        "ok": false,
+        "count": 0,
+        "queries": 5,
+        "failed": 5
+      },
+      "17173": {
+        "ok": true,
+        "count": 3,
+        "checked": 3,
+        "failed": 0
+      },
+      "新浪微博": {
+        "ok": true,
+        "count": 1,
+        "checked": 1,
+        "failed": 0
+      },
+      "小米遊戲": {
+        "ok": true,
+        "count": 1,
+        "checked": 1,
+        "failed": 0
+      },
+      "抖音": {
+        "ok": true,
+        "count": 0,
+        "checked": 1,
+        "failed": 0
+      },
+      "BWIKI": {
+        "ok": true,
+        "count": 2,
+        "checked": 2,
+        "failed": 0
+      }
+    }
+  }
 }
