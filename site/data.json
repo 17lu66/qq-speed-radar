@@ -1783,7 +1783,7 @@
   },
   "platform": "cn-mobile",
   "sync": {
-    "checkedAt": "2026-12-17T03:30:11+08:00",
+    "checkedAt": "2026-12-17T04:29:36+08:00",
     "sources": {
       "活動檔案": {
         "ok": true,
@@ -1798,10 +1798,10 @@
         "count": 0
       },
       "歷史返場搜尋": {
-        "ok": true,
-        "count": 29,
-        "attempted": 3,
-        "year": 2021
+        "ok": false,
+        "count": 0,
+        "attempted": 0,
+        "year": 2022
       },
       "跨站・Bing": {
         "ok": true,
@@ -1814,36 +1814,6 @@
         "count": 0,
         "queries": 5,
         "failed": 5
-      },
-      "跨站・17173": {
-        "ok": true,
-        "count": 3,
-        "checked": 3,
-        "failed": 0
-      },
-      "跨站・新浪微博": {
-        "ok": true,
-        "count": 1,
-        "checked": 1,
-        "failed": 0
-      },
-      "跨站・小米遊戲": {
-        "ok": true,
-        "count": 1,
-        "checked": 1,
-        "failed": 0
-      },
-      "跨站・抖音": {
-        "ok": true,
-        "count": 0,
-        "checked": 1,
-        "failed": 0
-      },
-      "跨站・BWIKI": {
-        "ok": true,
-        "count": 2,
-        "checked": 2,
-        "failed": 0
       }
     },
     "platform": "cn-mobile"
@@ -2438,7 +2408,7 @@
       "note": "登入並完成指定任務取得抽獎機會；每10抽增加一輛候選車，40抽從4輛候選車選1輛永久A車。非付費保底。"
     }
   ],
-  "lastActivitySync": "2026-12-17T03:30:11+08:00",
+  "lastActivitySync": "2026-12-17T04:29:36+08:00",
   "historyVisited": [
     "https://news.17173.com/content/02082025/203027210.shtml",
     "https://news.17173.com/content/10032026/224905135.shtml",
@@ -2455,11 +2425,11 @@
     "https://news.17173.com/content/05102025/173004708.shtml": "2026-12-17"
   },
   "crossStats": {
-    "year": 2025,
-    "item": "蓝泪星冕",
+    "year": 2026,
+    "item": "01机甲赛车云旌限时返场",
     "queries": 10,
-    "checked": 8,
-    "accepted": 7,
+    "checked": 0,
+    "accepted": 0,
     "candidateCount": 8,
     "engines": {
       "Bing": {
@@ -2473,36 +2443,6 @@
         "count": 0,
         "queries": 5,
         "failed": 5
-      },
-      "17173": {
-        "ok": true,
-        "count": 3,
-        "checked": 3,
-        "failed": 0
-      },
-      "新浪微博": {
-        "ok": true,
-        "count": 1,
-        "checked": 1,
-        "failed": 0
-      },
-      "小米遊戲": {
-        "ok": true,
-        "count": 1,
-        "checked": 1,
-        "failed": 0
-      },
-      "抖音": {
-        "ok": true,
-        "count": 0,
-        "checked": 1,
-        "failed": 0
-      },
-      "BWIKI": {
-        "ok": true,
-        "count": 2,
-        "checked": 2,
-        "failed": 0
       }
     }
   }
