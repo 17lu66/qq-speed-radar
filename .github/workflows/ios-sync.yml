@@ -1,0 +1,34 @@
+name: Radar Sync - unsigned iOS validation build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract source
+        run: unzip -o RadarSync_iOS_Source.zip
+      - name: Build validation app
+        working-directory: ios-sync
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          command -v xcodegen || brew install xcodegen
+          swiftc Sources/AssetParser.swift Tests/main.swift -o /tmp/radar-parser-tests
+          /tmp/radar-parser-tests
+          xcodegen generate
+          xcodebuild -project RadarSync.xcodeproj -scheme RadarSync -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          mkdir -p output/Payload
+          cp -R build/Build/Products/Release-iphoneos/RadarSync.app output/Payload/
+          (cd output && zip -qr RadarSync-unsigned.ipa Payload)
+          cp RadarSync.entitlements output/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RadarSync-unsigned
+          path: |
+            ios-sync/output/RadarSync-unsigned.ipa
+            ios-sync/output/RadarSync.entitlements
+          if-no-files-found: error
