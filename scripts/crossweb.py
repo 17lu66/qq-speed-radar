@@ -7,7 +7,7 @@ from update import fetch, PC, MOBILE, RANGE, dates, event, ident
 from history import parse_article as parse_17173
 TZ=timezone(timedelta(hours=8))
 HOSTS={'speedm.qq.com':'手遊官網','fcsy.qq.com':'手遊官網','pd.qq.com':'官方頻道','news.qq.com':'騰訊新聞','news.17173.com':'17173','www.17173.com':'17173','bbs.4399.cn':'4399','news.4399.com':'4399','m.ali213.net':'遊俠','www.ali213.net':'遊俠','www.sina.cn':'新浪微博','sina.cn':'新浪微博','weibo.com':'微博','www.weibo.com':'微博','www.bilibili.com':'B站','wiki.biligame.com':'BWIKI','www.douyin.com':'抖音','www.taptap.cn':'TapTap','www.taptap.com':'TapTap','game.xiaomi.com':'小米遊戲','m.3839.com':'好游快爆','www.eryou-wiki.com':'手遊檔案','post.smzdm.com':'什麼值得買'}
-SEEDS=['https://news.17173.com/content/05052025/153304548.shtml','https://news.17173.com/content/05132025/174203265.shtml','https://news.17173.com/content/05102025/173004708.shtml','https://www.sina.cn/news/detail/5370922610463765.html','https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100','https://www.douyin.com/video/7714553717432929572','https://wiki.biligame.com/qqspeed/%E4%BA%91%E9%80%8D','https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE']
+SEEDS=['https://news.17173.com/content/12012026/111125134.shtml','https://www.sina.cn/media/6437266238','https://www.douyin.com/video/7719239779897016201','https://news.17173.com/content/05052025/153304548.shtml','https://news.17173.com/content/05132025/174203265.shtml','https://news.17173.com/content/05102025/173004708.shtml','https://www.sina.cn/news/detail/5370922610463765.html','https://game.xiaomi.com/viewpoint/1359077112_1706772970467_100','https://www.douyin.com/video/7714553717432929572','https://wiki.biligame.com/qqspeed/%E4%BA%91%E9%80%8D','https://wiki.biligame.com/qqspeed/%E5%A5%96%E6%B1%A0%E6%95%B0%E6%8D%AE']
 def valid_url(url):
     try:
         p=u.urlsplit(url); h=p.hostname
@@ -89,10 +89,10 @@ def parse(raw,url):
     return list({(e['name'],e['start']):e for e in events}.values()),news,src
 
 def discover(old):
-    now=datetime.now(TZ); slot=now.toordinal()*12+now.hour//2; yr=2018+slot%max(1,now.year-2018+1)
+    now=datetime.now(TZ); slot=now.toordinal()*12+now.hour//2; yr=2017+slot%max(1,now.year-2017+1)
     groups=['site:news.17173.com OR site:news.4399.com OR site:m.ali213.net','site:weibo.com OR site:sina.cn OR site:douyin.com','site:bilibili.com OR site:wiki.biligame.com','site:speedm.qq.com OR site:pd.qq.com OR site:news.qq.com','site:taptap.cn OR site:game.xiaomi.com OR site:m.3839.com']
     base='QQ飞车手游 -端游 -电脑版 -极速领域'; active=[e for e in old.get('events',[]) if e.get('end','')>=now.date().isoformat()]; item=active[slot%len(active)]['name'].split('／')[0] if active else '机甲珍宝'
-    queries=[base+' 最新 活动 返场 '+now.strftime('%Y年%m月'),base+' 返场 '+str(yr)+'年',base+' '+item+' 保底 奖池 历史',base+' 佛系明珠 爆料',base+' 活动 '+groups[slot%len(groups)]]
+    queries=[base+' 最新 活动 返场 '+now.strftime('%Y年%m月'),base+' 返场 '+str(yr)+'年'+str((slot//max(1,now.year-2017+1))%12+1)+'月',base+' '+item+' 保底 奖池 历史',base+' 佛系明珠 爆料',base+' 活动 '+groups[slot%len(groups)]]
     jobs=[(engine,q) for engine in ('Bing','DuckDuckGo') for q in queries]; states={k:{'ok':False,'count':0,'queries':0,'failed':0} for k in ('Bing','DuckDuckGo')}; urls=list(SEEDS)
     def run(job):
         try:return job[0],search(*job),False

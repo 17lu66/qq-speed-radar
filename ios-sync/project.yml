@@ -1,0 +1,28 @@
+name: RadarSync
+options:
+  bundleIdPrefix: com.ken.radar
+  deploymentTarget:
+    iOS: '27.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    CODE_SIGNING_ALLOWED: NO
+targets:
+  RadarSync:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ken.radar.sync
+        TARGETED_DEVICE_FAMILY: '1'
+        MARKETING_VERSION: '0.1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_ENTITLEMENTS: RadarSync.entitlements
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: 飛車雷達 Sync
+        UILaunchScreen: {}
+        UIBackgroundModes: [screen-capture]
+        NSScreenCaptureUsageDescription: 由你主動授權，短時間辨識 QQ 飛車大廳的資產數字，不儲存或傳送畫面。

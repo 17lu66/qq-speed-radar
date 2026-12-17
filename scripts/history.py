@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 from datetime import date
 from update import fetch, dates, category, ident, PC, MOBILE, MODES
 HOST='news.17173.com'
-SEEDS=['https://news.17173.com/content/02082025/203027210.shtml','https://news.17173.com/content/10032026/224905135.shtml','https://news.17173.com/content/12012026/111125134.shtml']
+SEEDS=['https://news.17173.com/z/qqfcsy/content/01132020/232353074.shtml','https://news.17173.com/z/qqfcsy/content/12272020/162121142_1.shtml','https://news.17173.com/content/02082025/203027210.shtml','https://news.17173.com/content/10032026/224905135.shtml','https://news.17173.com/content/12012026/111125134.shtml']
 def parse_article(raw,url):
     soup=BeautifulSoup(raw,'html.parser'); h=soup.find('h1')
     if not h:return []
@@ -44,9 +44,16 @@ def parse_article(raw,url):
 def discover(old):
     # Rotate years so each run looks at a different historical period. Search engine coverage is incomplete.
     from datetime import datetime,timezone
-    yr=2018+(datetime.now(timezone.utc).toordinal()*12+datetime.now(timezone.utc).hour//2)%max(1,datetime.now(timezone.utc).year-2018+1)
+    yr=2017+(datetime.now(timezone.utc).toordinal()*12+datetime.now(timezone.utc).hour//2)%max(1,datetime.now(timezone.utc).year-2017+1)
     q=f'site:news.17173.com QQ飞车手游 返场 活动 {yr}年'
     seen=set(old.get('historyVisited',[])); urls=list(SEEDS)
+    try:
+        idx='https://news.17173.com/z/qqfcsy/morelist/12162019/144122107.shtml'
+        soup=BeautifulSoup(fetch(idx),'html.parser')
+        for a in soup.select('a[href]'):
+            t=a.get_text(' ',strip=True);url=urllib.parse.urljoin(idx,a['href'])
+            if re.search('返场|返場|首发|首發|活动|活動|抽奖|抽獎|福利|机甲|機甲',t) and '/z/qqfcsy/content/' in url and not PC.search(t):urls.append(url)
+    except Exception:pass
     try:
         rss=ET.fromstring(fetch('https://www.bing.com/search?'+urllib.parse.urlencode({'q':q,'format':'rss','setlang':'zh-CN','cc':'CN'})))
         urls.extend(i.findtext('link','') for i in rss.findall('.//item')[:12])

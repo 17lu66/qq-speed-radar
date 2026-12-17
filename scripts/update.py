@@ -121,18 +121,22 @@ def merge(old,events,news,sources):
     # Match normalized title + start, avoid overwriting curated values and preserve wish IDs.
     def norm(t): return re.sub(r'[\W_]|限时返场|限時返場|首发|首發|上新|套装|套裝','',t).lower()
     for e in events:
-        duplicates=[x for x in existing.values() if x['start']==e['start'] and (norm(x['name'])==norm(e['name']) or (len(norm(x['name']))>=4 and norm(x['name']) in norm(e['name'])))]
+        duplicates=[x for x in existing.values() if x['start']==e['start'] and (x['id']==e['id'])]
         if not duplicates: existing[e['id']]=e
-    images={x['name']:(x.get('image'),x.get('imageSource'),x.get('imageNote')) for x in existing.values() if x.get('image')}
+        else:
+            target=duplicates[0]
+            for k,v in e.items():
+                if target.get(k) in (None,'') and v not in (None,''):target[k]=v
+    images={(x['cat'],x['name']):(x.get('image'),x.get('imageSource'),x.get('imageNote')) for x in existing.values() if x.get('image')}
     for x in existing.values():
-        if not x.get('image') and x['name'] in images:
-            im,src,note=images[x['name']]; x.update(image=im,imageSource=src or x['source'],imageNote='同名物品歷史外觀圖，非當期海報')
-    old['events']=sorted(existing.values(),key=lambda e:(e['start'],e['id']))[-4500:]
+        if not x.get('image') and (x['cat'],x['name']) in images:
+            im,src,note=images[(x['cat'],x['name'])]; x.update(image=im,imageSource=src or x['source'],imageNote='同名物品歷史外觀圖，非當期海報')
+    old['events']=sorted(existing.values(),key=lambda e:(e['start'],e['id']))
     old['sources'].update(sources)
     # Keep source entries used by events, plus the hand-curated links.
-    used={e['source'] for e in old['events']}
+    used={e['source'] for e in old['events']} | {e.get('imageSource') for e in old['events']}
     old['sources']={k:v for k,v in old['sources'].items() if k in used or not k.startswith('archive-')}
-    items={n['id']:n for n in old.get('news',[])}; items.update({n['id']:n for n in news}); old['news']=sorted(items.values(),key=lambda n:n.get('date','') or '')[-350:]
+    items={n['id']:n for n in old.get('news',[])}; items.update({n['id']:n for n in news}); old['news']=sorted(items.values(),key=lambda n:n.get('date','') or '')[-3000:]
     return old
 
 def main():
@@ -157,7 +161,30 @@ def main():
         ce,cn,cs,st=cross_discover(old);events.extend(ce);news.extend(cn);sources.update(cs)
         state.update({'跨站・'+k:v for k,v in st.items()})
     except Exception as exc:state['跨站搜尋']={'ok':False,'error':type(exc).__name__}
-    previous_ids={e['id'] for e in old['events']}; merge(old,events,news,sources)
+    previous_ids={e['id'] for e in old['events']}; previous_state=old.get('sync',{}).get('sources',{}); merge(old,events,news,sources)
+    from organize import build
+    build(old)
+    try:
+        from enrich import run
+        state['圖片補查']=run(old)
+    except Exception as exc:state['圖片補查']={'ok':False,'error':type(exc).__name__}
+    try:
+        from itemdex import run as dex_run
+        state['獨立物品圖鑑']=dex_run(old)
+    except Exception as exc:state['獨立物品圖鑑']={'ok':False,'error':type(exc).__name__}
+    try:
+        from bulk_catalog import run as bulk_run
+        state['圖鑑批量與影片補查']=bulk_run(old)
+    except Exception as exc:state['圖鑑批量與影片補查']={'ok':False,'error':type(exc).__name__}
+    try:
+        from video_frames import run as frames_run
+        state['可授權影片擷取']=frames_run(old)
+    except Exception as exc:state['可授權影片擷取']={'ok':False,'error':type(exc).__name__}
+    build(old)
+    old['schemaVersion']=8
+    for k,v in state.items():
+        v['lastSuccess']=now if v.get('ok') else previous_state.get(k,{}).get('lastSuccess','')
+    old['changes']=(old.get('changes',[])+[{'at':now,'added':len({e['id'] for e in old['events']}-previous_ids),'quality':old['quality']}])[-60:]
     if {e['id'] for e in old['events']}-previous_ids: old['updated']=now[:10]
     old['sync']={'checkedAt':now,'sources':state,'platform':'cn-mobile'}
     DATA.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n'); print(json.dumps(old['sync'],ensure_ascii=False))

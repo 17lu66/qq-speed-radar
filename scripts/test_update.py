@@ -16,5 +16,6 @@ class Tests(unittest.TestCase):
         self.assertIsNone(dates('2月30日-3月5日',2026,2))
     def test_merge(self):
         e=event('剑芯限时返场','寻宝-工坊','2026-12-16','2026-12-22','s');old={'events':[dict(e,id='curated',price=30)],'sources':{'s':{}}}
-        self.assertEqual(merge(old,[e],[],{})['events'][0]['price'],30); self.assertEqual(len(old['events']),1)
+        from organize import build
+        out=merge(old,[e],[],{}); self.assertEqual(next(x for x in out['events'] if x['id']=='curated')['price'],30); self.assertEqual(len(build(out)['catalog']),1); self.assertEqual(len(out['catalog'][0]['periods']),1)
 if __name__=='__main__': unittest.main()
