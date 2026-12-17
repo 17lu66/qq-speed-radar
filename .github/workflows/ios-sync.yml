@@ -1,34 +1,63 @@
-name: Radar Sync - unsigned iOS validation build
+name: Radar Sync V9 iOS Build
+
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: Xcode 27 Runner
+        type: choice
+        default: xcode-27
+        options:
+          - xcode-27
+          - macos-26
+
 permissions:
   contents: read
+
 jobs:
   build:
-    runs-on: xcode-27
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 20
+
     steps:
       - uses: actions/checkout@v4
-      - name: Extract source
-        run: unzip -o RadarSync_iOS_Source.zip
-      - name: Build validation app
+
+      - name: Prepare Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          XCODE=$(find /Applications -maxdepth 1 -name "Xcode_27*.app" | sort -V | tail -1)
+          if [ -n "$XCODE" ]; then
+            echo "DEVELOPER_DIR=$XCODE/Contents/Developer" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build RadarSync
         working-directory: ios-sync
         run: |
           set -euo pipefail
           xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
           command -v xcodegen || brew install xcodegen
-          swiftc Sources/AssetParser.swift Tests/main.swift -o /tmp/radar-parser-tests
-          /tmp/radar-parser-tests
+          swiftc Sources/AssetParser.swift Tests/main.swift -o /tmp/radar-tests
+          /tmp/radar-tests
           xcodegen generate
-          xcodebuild -project RadarSync.xcodeproj -scheme RadarSync -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          xcodebuild \
+            -project RadarSync.xcodeproj \
+            -scheme RadarSync \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
           mkdir -p output/Payload
           cp -R build/Build/Products/Release-iphoneos/RadarSync.app output/Payload/
-          (cd output && zip -qr RadarSync-unsigned.ipa Payload)
-          cp RadarSync.entitlements output/
+          cd output
+          zip -qr RadarSync-unsigned.ipa Payload
+
       - uses: actions/upload-artifact@v4
         with:
-          name: RadarSync-unsigned
-          path: |
-            ios-sync/output/RadarSync-unsigned.ipa
-            ios-sync/output/RadarSync.entitlements
+          name: RadarSync-V9
+          path: ios-sync/output/RadarSync-unsigned.ipa
           if-no-files-found: error
