@@ -71,7 +71,6 @@ final class CaptureModel: NSObject, ObservableObject, SCContentSharingPickerObse
     private func start(_ filter: SCContentFilter) {
         let config = SCStreamConfiguration()
         config.width = 1600; config.height = 740
-        config.minimumFrameInterval = CMTime(value: 1, timescale: 1)
         config.capturesAudio = false
         let output = FrameReader()
         output.onValues = { [weak self] values in DispatchQueue.main.async { guard let self, self.running else { return }; self.pending.merge(values) { _, new in new } } }
