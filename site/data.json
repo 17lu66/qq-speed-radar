@@ -8008,16 +8008,64 @@
       "url": "https://news.17173.com/z/qqfcsy/content/12022020/180556292.shtml",
       "level": "媒體轉述",
       "date": "2020-12-02"
+    },
+    "cross-f52bd473a3a09a35f3": {
+      "name": "17173・QQ飞车手游 最受欢迎的魔法套返场了",
+      "url": "https://news.17173.com/z/qqfcsy/content/12022020/180545082.shtml",
+      "level": "媒體轉述",
+      "date": "2020-12-02"
+    },
+    "cross-67e0f71b9adaca1201": {
+      "name": "17173・QQ飞车手游 新赛道和全新炫酷A车降临",
+      "url": "https://news.17173.com/z/qqfcsy/content/11292020/161659060.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-29"
+    },
+    "cross-b3da93d8cd2c4749b8": {
+      "name": "17173・QQ飞车手游 鸿运宝箱的纸盒人套装",
+      "url": "https://news.17173.com/z/qqfcsy/content/11222020/185519871.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-22"
+    },
+    "cross-bb1cf11463f4adba65": {
+      "name": "17173・QQ飞车手游 宝宝衣服又上新 白嫖白嫖",
+      "url": "https://news.17173.com/z/qqfcsy/content/11212020/180852964.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-21"
+    },
+    "cross-73d4b1e217d27d7dfe": {
+      "name": "17173・QQ飞车手游 全新幻蝶情侣魔法套装登场",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    "cross-d5fddb3a3f77af82fc": {
+      "name": "17173・QQ飞车手游 双十一众多热门衣服返场",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183801600.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    "cross-61143f8fc4b1d7def6": {
+      "name": "17173・QQ飞车手游 人气套装蝶梦森灵套装",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183750446.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    "cross-8b8b9a76e33907713e": {
+      "name": "17173・QQ飞车手游 吃圭人！回血福利来了~",
+      "url": "https://news.17173.com/z/qqfcsy/content/11162020/093339250.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-16"
     }
   },
   "platform": "cn-mobile",
   "sync": {
-    "checkedAt": "2026-12-19T16:30:06+08:00",
+    "checkedAt": "2026-12-19T18:23:15+08:00",
     "sources": {
       "活動檔案": {
         "ok": true,
         "count": 47,
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       },
       "佛系明珠": {
         "ok": false,
@@ -8033,7 +8081,7 @@
         "ok": false,
         "count": 0,
         "attempted": 5,
-        "year": 2019,
+        "year": 2020,
         "lastSuccess": "2026-12-17T10:37:17+08:00"
       },
       "跨站・Bing": {
@@ -8041,7 +8089,7 @@
         "count": 50,
         "queries": 5,
         "failed": 0,
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       },
       "跨站・DuckDuckGo": {
         "ok": false,
@@ -8052,24 +8100,24 @@
       },
       "圖片補查": {
         "ok": true,
-        "count": 1,
+        "count": 0,
         "attempted": 16,
         "checked": 40,
-        "missing": 179,
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "missing": 180,
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       },
       "獨立物品圖鑑": {
         "ok": false,
         "count": 0,
         "attempted": 28,
         "parsed": 0,
-        "total": 1243,
+        "total": 1247,
         "lastSuccess": "2026-12-19T14:32:37+08:00"
       },
       "圖鑑批量與影片補查": {
         "ok": true,
-        "count": 4,
-        "total": 1247,
+        "count": 5,
+        "total": 1252,
         "videoCandidates": 0,
         "videoAttempted": 12,
         "sources": {
@@ -8078,38 +8126,39 @@
             "count": 208
           },
           "QCar名稱索引": {
-            "ok": true,
-            "count": 208
+            "ok": false,
+            "error": "HTTPError",
+            "count": 0
           },
           "赛车图鉴": {
-            "ok": true,
-            "count": 95,
-            "error": null
+            "ok": false,
+            "count": 0,
+            "error": "HTTPError"
           },
           "宠物图鉴": {
             "ok": false,
             "count": 0,
-            "error": null
+            "error": "HTTPError"
           },
           "套装图鉴": {
             "ok": false,
             "count": 0,
-            "error": null
+            "error": "HTTPError"
           },
           "赛道图鉴": {
-            "ok": true,
-            "count": 131,
-            "error": null
+            "ok": false,
+            "count": 0,
+            "error": "HTTPError"
           },
           "座椅图鉴": {
             "ok": false,
             "count": 0,
-            "error": null
+            "error": "HTTPError"
           },
           "荣誉称号": {
             "ok": false,
             "count": 0,
-            "error": null
+            "error": "HTTPError"
           },
           "个性化装饰": {
             "ok": false,
@@ -8117,56 +8166,55 @@
             "error": "HTTPError"
           },
           "4399 賽車": {
-            "ok": false,
-            "error": "TimeoutError",
-            "count": 0
+            "ok": true,
+            "count": 57
           },
           "4399 服飾": {
             "ok": true,
             "count": 45
           },
           "分類 赛车": {
-            "ok": true,
-            "count": 100,
-            "more": true
+            "ok": false,
+            "count": 0,
+            "error": "HTTPError"
           },
           "分類 赛车皮肤": {
             "ok": false,
             "count": 0,
-            "more": false
+            "error": "HTTPError"
           },
           "分類 宠物": {
-            "ok": true,
-            "count": 100,
-            "more": true
+            "ok": false,
+            "count": 0,
+            "error": "HTTPError"
           },
           "分類 骑宠": {
             "ok": false,
             "count": 0,
-            "more": false
+            "error": "HTTPError"
           },
           "分類 套装": {
             "ok": false,
             "count": 0,
-            "more": false
+            "error": "HTTPError"
           },
           "分類 座椅": {
             "ok": false,
             "count": 0,
-            "more": false
+            "error": "HTTPError"
           },
           "分類 开场show": {
             "ok": false,
             "count": 0,
-            "more": false
+            "error": "HTTPError"
           },
           "歷史資料逐頁掃描": {
             "ok": true,
-            "count": 9,
-            "articles": 11,
-            "events": 1,
-            "nextPage": 29,
-            "pending": 3
+            "count": 8,
+            "articles": 16,
+            "events": 0,
+            "nextPage": 30,
+            "pending": 0
           },
           "BWIKI批量圖片": {
             "ok": true,
@@ -8175,13 +8223,13 @@
             "requestsSucceeded": 0
           }
         },
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       },
       "可授權影片擷取": {
         "ok": true,
         "count": 0,
         "failed": 0,
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       }
     },
     "platform": "cn-mobile"
@@ -8230,9 +8278,65 @@
       "date": "2020-02-28"
     },
     {
+      "id": "cross-8b8b9a76e33907713e",
+      "title": "QQ飞车手游 吃圭人！回血福利来了~",
+      "url": "https://news.17173.com/z/qqfcsy/content/11162020/093339250.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-16"
+    },
+    {
+      "id": "cross-73d4b1e217d27d7dfe",
+      "title": "QQ飞车手游 全新幻蝶情侣魔法套装登场",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    {
+      "id": "cross-d5fddb3a3f77af82fc",
+      "title": "QQ飞车手游 双十一众多热门衣服返场",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183801600.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    {
+      "id": "cross-61143f8fc4b1d7def6",
+      "title": "QQ飞车手游 人气套装蝶梦森灵套装",
+      "url": "https://news.17173.com/z/qqfcsy/content/11192020/183750446.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-19"
+    },
+    {
+      "id": "cross-bb1cf11463f4adba65",
+      "title": "QQ飞车手游 宝宝衣服又上新 白嫖白嫖",
+      "url": "https://news.17173.com/z/qqfcsy/content/11212020/180852964.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-21"
+    },
+    {
+      "id": "cross-b3da93d8cd2c4749b8",
+      "title": "QQ飞车手游 鸿运宝箱的纸盒人套装",
+      "url": "https://news.17173.com/z/qqfcsy/content/11222020/185519871.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-22"
+    },
+    {
+      "id": "cross-67e0f71b9adaca1201",
+      "title": "QQ飞车手游 新赛道和全新炫酷A车降临",
+      "url": "https://news.17173.com/z/qqfcsy/content/11292020/161659060.shtml",
+      "level": "媒體轉述",
+      "date": "2020-11-29"
+    },
+    {
       "id": "cross-d944a79ec441e1b5ac",
       "title": "QQ飞车手游 新动作套装星之王冠上线",
       "url": "https://news.17173.com/z/qqfcsy/content/12022020/180556292.shtml",
+      "level": "媒體轉述",
+      "date": "2020-12-02"
+    },
+    {
+      "id": "cross-f52bd473a3a09a35f3",
+      "title": "QQ飞车手游 最受欢迎的魔法套返场了",
+      "url": "https://news.17173.com/z/qqfcsy/content/12022020/180545082.shtml",
       "level": "媒體轉述",
       "date": "2020-12-02"
     },
@@ -30532,7 +30636,8 @@
         "https://news.17173.com/z/qqfcsy/content/09172021/180025990.shtml",
         "https://news.17173.com/z/qqfcsy/content/03202021/143512089.shtml",
         "https://news.17173.com/z/qqfcsy/content/01112021/183411662.shtml",
-        "https://news.17173.com/z/qqfcsy/content/11292020/161648888.shtml"
+        "https://news.17173.com/z/qqfcsy/content/11292020/161648888.shtml",
+        "https://news.17173.com/z/qqfcsy/content/11262020/183650545.shtml"
       ],
       "media": [
         {
@@ -30599,6 +30704,11 @@
           "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/PpanDBboyggwoko.jpg!a-3-854x.jpg",
           "source": "https://news.17173.com/z/qqfcsy/content/11292020/161648888.shtml",
           "kind": "圖片"
+        },
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/mDMnUvboxDcEasE.jpg!a-3-854x.jpg",
+          "source": "https://news.17173.com/z/qqfcsy/content/11262020/183650545.shtml",
+          "kind": "圖片"
         }
       ],
       "aliases": []
@@ -30657,7 +30767,8 @@
       "cat": "動作",
       "sources": [
         "https://news.17173.com/z/qqfcsy/content/01132022/181853154.shtml",
-        "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml"
+        "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml",
+        "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml"
       ],
       "media": [
         {
@@ -30668,6 +30779,11 @@
         {
           "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vwQySGbpepkelfE.gif!a-3-854x.gif",
           "source": "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml",
+          "kind": "動圖"
+        },
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/jnzbKDboxnzwlrA.gif!a-3-854x.gif",
+          "source": "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml",
           "kind": "動圖"
         }
       ],
@@ -40135,12 +40251,18 @@
       "name": "幻蝶",
       "cat": "服飾",
       "sources": [
-        "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml"
+        "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml",
+        "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml"
       ],
       "media": [
         {
           "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/slqYXzbpepkeoob.png!a-3-854x.png",
           "source": "https://news.17173.com/z/qqfcsy/content/04302021/164034833.shtml",
+          "kind": "圖片"
+        },
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/uEHfvSboxnzwjsA.png!a-3-854x.png",
+          "source": "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml",
           "kind": "圖片"
         }
       ],
@@ -41039,6 +41161,86 @@
         }
       ],
       "aliases": []
+    },
+    {
+      "id": "dex-4f6665942ce185c000",
+      "name": "音乐风暴",
+      "cat": "服飾",
+      "sources": [
+        "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml"
+      ],
+      "media": [
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/mmymJTboxDdslDz.png!a-3-854x.png",
+          "source": "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml",
+          "kind": "圖片"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dex-9ab7d20c48479834ea",
+      "name": "音乐风暴背饰",
+      "cat": "背飾",
+      "sources": [
+        "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml"
+      ],
+      "media": [
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/foGxOmboxDdslvg.jpg!a-3-854x.jpg",
+          "source": "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml",
+          "kind": "圖片"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dex-4db6bc536088bc6c08",
+      "name": "音乐风暴手持",
+      "cat": "手持",
+      "sources": [
+        "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml"
+      ],
+      "media": [
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/jUCdXmboxDdslrg.jpg!a-3-854x.jpg",
+          "source": "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml",
+          "kind": "圖片"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dex-9ab6ec0bb8b06c2999",
+      "name": "音乐风暴戒指",
+      "cat": "戒指",
+      "sources": [
+        "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml"
+      ],
+      "media": [
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/DJBorkboxDdslgq.jpg!a-3-854x.jpg",
+          "source": "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml",
+          "kind": "圖片"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dex-cc5fa288fd53751783",
+      "name": "幻蝶戒指",
+      "cat": "戒指",
+      "sources": [
+        "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml"
+      ],
+      "media": [
+        {
+          "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/BmhbVIboxnzwkcg.png!a-3-854x.png",
+          "source": "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml",
+          "kind": "圖片"
+        }
+      ],
+      "aliases": []
     }
   ],
   "dexCategories": [
@@ -41091,7 +41293,7 @@
     "賽道",
     "其他"
   ],
-  "lastActivitySync": "2026-12-19T16:30:06+08:00",
+  "lastActivitySync": "2026-12-19T18:23:15+08:00",
   "historyVisited": [
     "https://news.17173.com/content/02082025/203027210.shtml",
     "https://news.17173.com/content/10032026/224905135.shtml",
@@ -41112,8 +41314,8 @@
     "https://www.douyin.com/video/7719239779897016201": "2026-12-19"
   },
   "crossStats": {
-    "year": 2023,
-    "item": "芳时予梦",
+    "year": 2024,
+    "item": "传说级骑宠皮肤帝皇魂狮 赤火返场",
     "queries": 10,
     "checked": 0,
     "accepted": 0,
@@ -41124,7 +41326,7 @@
         "count": 50,
         "queries": 5,
         "failed": 0,
-        "lastSuccess": "2026-12-19T16:30:06+08:00"
+        "lastSuccess": "2026-12-19T18:23:15+08:00"
       },
       "DuckDuckGo": {
         "ok": false,
@@ -41145,12 +41347,12 @@
       "date": "2026-12-15"
     },
     "https://www.sina.cn/news/detail/5373557472760075.html": {
-      "at": "2026-12-19T16:33:47+08:00",
+      "at": "2026-12-19T18:26:03+08:00",
       "date": null
     }
   },
   "sinaLast": {
-    "checked": "2026-12-19T16:33:47+08:00",
+    "checked": "2026-12-19T18:26:03+08:00",
     "attempted": 1,
     "verified": 0
   },
@@ -41253,20 +41455,20 @@
     "开场show极简": "2026-12-19T16:30:58+08:00",
     "秋野往事": "2026-12-19T16:30:58+08:00",
     "甜梦娃娃机": "2026-12-19T16:30:58+08:00",
-    "虎跃乾坤": "2026-12-18T18:35:44+08:00",
-    "金虎献瑞": "2026-12-18T18:35:44+08:00",
-    "福虎": "2026-12-18T18:35:44+08:00",
-    "穹梦韶宇": "2026-12-18T18:35:44+08:00",
-    "仙若灵溪": "2026-12-18T18:35:44+08:00",
-    "九天神鸟日钧": "2026-12-18T18:35:44+08:00",
-    "序列未来绯樱": "2026-12-18T18:35:44+08:00",
-    "九天神鸟朔月": "2026-12-18T18:35:44+08:00",
+    "虎跃乾坤": "2026-12-19T18:24:11+08:00",
+    "金虎献瑞": "2026-12-19T18:24:11+08:00",
+    "福虎": "2026-12-19T18:24:11+08:00",
+    "穹梦韶宇": "2026-12-19T18:24:11+08:00",
+    "仙若灵溪": "2026-12-19T18:24:11+08:00",
+    "九天神鸟日钧": "2026-12-19T18:24:11+08:00",
+    "序列未来绯樱": "2026-12-19T18:24:11+08:00",
+    "九天神鸟朔月": "2026-12-19T18:24:11+08:00",
     "九天神鸟": "2026-12-17T22:39:49+08:00",
-    "序列未来燃冰球手": "2026-12-18T18:35:44+08:00",
-    "穹梦韶宇星夜": "2026-12-18T18:35:44+08:00",
-    "序列未来杨戬": "2026-12-18T18:35:44+08:00",
-    "穹梦韶宇宝宝套装": "2026-12-18T18:35:44+08:00",
-    "序列未来梦魇": "2026-12-18T18:35:44+08:00",
+    "序列未来燃冰球手": "2026-12-19T18:24:11+08:00",
+    "穹梦韶宇星夜": "2026-12-19T18:24:11+08:00",
+    "序列未来杨戬": "2026-12-19T18:24:11+08:00",
+    "穹梦韶宇宝宝套装": "2026-12-19T18:24:11+08:00",
+    "序列未来梦魇": "2026-12-19T18:24:11+08:00",
     "魔法套装今生不渝浪漫返场": "2026-12-18T00:32:54+08:00",
     "骑宠瑞泽祥麟限时返场": "2026-12-19T00:28:38+08:00",
     "骑宠火狱龙息限时返场": "2026-12-19T00:28:38+08:00",
@@ -41332,8 +41534,8 @@
     "人气a车破风返场星座祈愿": "2026-12-19T16:30:58+08:00",
     "车手们还记得前几天参与公测三周年人气返场投票嘛那么今天就来公布最终结果快来一起看看有哪些吧": "2026-12-19T16:30:58+08:00",
     "圣雪颂歌莲梦套装返场时空宝藏": "2026-12-19T16:30:58+08:00",
-    "仙灵鹤限时返场宠物秘境": "2026-12-18T20:37:42+08:00",
-    "最近返场的钻石礼包券赛车赤魂幽灵": "2026-12-18T22:39:17+08:00",
+    "仙灵鹤限时返场宠物秘境": "2026-12-19T18:24:11+08:00",
+    "最近返场的钻石礼包券赛车赤魂幽灵": "2026-12-19T18:24:11+08:00",
     "晴空暖阳礼盒限时返场": "2026-12-18T22:39:17+08:00",
     "梦幻花海礼盒限时返场": "2026-12-18T22:39:17+08:00",
     "水龙吟宝宝套装限时返场": "2026-12-19T02:34:20+08:00",
@@ -41347,7 +41549,8 @@
     "雪鸢白羽套装限时返场": "2026-12-19T06:25:15+08:00",
     "暗夜黑羽套装限时返场": "2026-12-19T06:25:15+08:00",
     "福利四暗夜黑羽套装限时返场": "2026-12-19T06:25:15+08:00",
-    "爱的魔力转圈圈专属动作套装雪凝冰羽将迎来返场助力新的一年牛气出发": "2026-12-19T10:33:48+08:00"
+    "爱的魔力转圈圈专属动作套装雪凝冰羽将迎来返场助力新的一年牛气出发": "2026-12-19T10:33:48+08:00",
+    "魔法套装星之王冠返场": "2026-12-19T18:24:11+08:00"
   },
   "imageChecks": {
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/xiIKxubnEphxnfe.jpg": {
@@ -41384,11 +41587,11 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vFSEqmbtpmpFrzt.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/e/e2/hb1s0d040y81ctfgqrinqexqjcipvx5.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://fs.img4399.com/bbs/202412/3/2024004679891/GojE4lgmra.1080x629.png~740x0": {
       "state": "ok",
@@ -41396,11 +41599,11 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/kXgTUVbsBeqlvqF.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/FRjpWRbtpmpFrAo.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WeMHhgbuixzlzsk.png": {
       "state": "ok",
@@ -41408,7 +41611,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/SWDknzbuebdACko.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/qLlOojbuixzlAqi.png": {
       "state": "ok",
@@ -41416,7 +41619,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/sUoxCmbuixzlAuv.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/UgomyNbnEphxseE.gif": {
       "state": "ok",
@@ -41428,7 +41631,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/omIIPybnEphxnoD.jpg": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://img1.ali213.net/glpic/2024/12/03/584_2024120341454589.jpg": {
       "state": "ok",
@@ -41440,7 +41643,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WySHUmbuixzlzpi.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/RpTbtzbuixzlzpn.png": {
       "state": "ok",
@@ -41452,7 +41655,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/umfBlDbnEphxtjx.jpg": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/tyLXygbuixzlArr.png": {
       "state": "ok",
@@ -41472,7 +41675,7 @@
     },
     "https://fs.img4399.com/bbs/202412/3/2024004679909/W0GfLuZmdD.1000x640.png~740x0": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/pwpvbmbuixzlztc.png": {
       "state": "ok",
@@ -41512,7 +41715,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/uqhlDebpwpBheEo.jpg!a-3-854x.jpg": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/nmxewSbuifCmfma.png": {
       "state": "ok",
@@ -41520,7 +41723,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/ObMRyHbteznArbz.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/yEepFNbteznAsjs.png!a-3-854x.png": {
       "state": "ok",
@@ -41528,7 +41731,7 @@
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/%E5%BA%8F%E5%88%97%E6%9C%AA%E6%9D%A5LYR.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/YJawNUbubFqilCa.png": {
       "state": "ok",
@@ -41540,11 +41743,11 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/YcTabVbteznAtch.jpg!a-3-854x.jpg": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/EpqThYbteznAqym.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/nzkSgYbuixzlzta.png": {
       "state": "ok",
@@ -41552,7 +41755,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WiqQkgbteznAuzr.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/MdTJRBbteznArzz.png!a-3-854x.png": {
       "state": "ok",
@@ -41576,19 +41779,19 @@
     },
     "https://newsimg.5054399.com/uploads/180514/_094K5213.jpg": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/bsRIWfboypmxpDp.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/wHmgjKbsCAxfroA.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/LQEtXNbsBeqlvcb.jpg!a-3-854x.jpg": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/CqxhELbsBeqlwcf.png": {
       "state": "ok",
@@ -41604,7 +41807,7 @@
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/惊鸿.png": {
       "state": "unverified",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/S-天行者.png": {
       "state": "unverified",
@@ -41620,23 +41823,23 @@
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/晶耀之星.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/金刃黄蜂.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/S-时序使者.png": {
       "state": "unverified",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/玉兔雷诺.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/双生战神.png": {
       "state": "unverified",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/奥莉娜.png": {
       "state": "unverified",
@@ -41648,19 +41851,19 @@
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/永夜之吻·暗爵.png": {
       "state": "unverified",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/S-裁决者.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/天蓬.png": {
       "state": "unverified",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://wiki.biligame.com/qqspeed/Special:Filepath/绝影剃刀.png": {
       "state": "unverified",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/rDKsUObsBeqlwcs.gif!a-3-854x.gif": {
       "state": "ok",
@@ -41684,7 +41887,7 @@
     },
     "https://patchwiki.biligame.com/images/qqspeed/d/d5/mmmkvykyungupf192whvr16575qzcc9.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/7/7a/roj3ramwxg8rhxk9tlp64v814tx6gno.png": {
       "state": "ok",
@@ -41692,19 +41895,19 @@
     },
     "https://patchwiki.biligame.com/images/qqspeed/2/20/44pp5kuyd64fkjhvwx3y7dguiul87ef.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/1/11/em94lpczq4cd466oy8c9mc1tu4zf2rt.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WiRYDEbpzwelnve.gif!a-3-854x.gif": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/1/18/meo5lnmj6va3bkyj0kgoamgcmghsl8w.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/e/e3/ewbdyc785lifvri196n097badi22qkt.png": {
       "state": "ok",
@@ -41712,7 +41915,7 @@
     },
     "https://patchwiki.biligame.com/images/qqspeed/8/81/o0sb4xtytq58lk19tbyjx5lk0mj3w60.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/5/5a/6tmcb7r49pn99urq25ptmbvgomaia4k.png": {
       "state": "ok",
@@ -41728,7 +41931,7 @@
     },
     "https://patchwiki.biligame.com/images/qqspeed/b/bc/p1wxl42hxp36j7krdy7kjabt3t69sym.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://patchwiki.biligame.com/images/qqspeed/8/81/65qsi9zwce9podm96gzn19x9j7805mv.png": {
       "state": "ok",
@@ -41736,7 +41939,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/EGdEygbprBquagq.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T14:33:25+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/tgWGqGbprBquelu.gif!a-3-854x.gif": {
       "state": "ok",
@@ -41748,7 +41951,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/bRCGNUbpkpejqud.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/cWAhPLbpkpejrtE.png!a-3-854x.png": {
       "state": "ok",
@@ -41780,7 +41983,7 @@
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/sQCqqdbpbaeDgnh.png!a-3-854x.png": {
       "state": "ok",
-      "at": "2026-12-19T12:30:34+08:00"
+      "at": "2026-12-19T18:24:11+08:00"
     },
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/eqqGHDbpkdomhpm.gif!a-3-854x.gif": {
       "state": "ok",
@@ -46314,6 +46517,166 @@
     "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/JpbghtbsCAxfrEx.png!a-3-854x.png": {
       "state": "ok",
       "at": "2026-12-19T16:31:36+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/a/aa/l4lam78v0thkbp7thhqtstpzoyse98j.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/QShGmTbugarwgvx.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/iWiepobpoxCAfDd.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/WufpuXbpugfEwfl.gif!a-3-854x.gif": {
+      "state": "unverified",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/npqDYrbphqamkqg.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://wiki.biligame.com/qqspeed/Special:Filepath/亚洲荣耀.png": {
+      "state": "unverified",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/PpanDBboyggwoko.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/rucSuebpugfEyyu.gif!a-3-854x.gif": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/dvPeTebpglDDrvm.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/bywpgYbpodCddCm.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/fXfRRrbppvFsmDr.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/e/ef/fn3fzmu58idniyzjil3vhc5bsx3c0e8.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/HLhxoQboFEkcdtj.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/2/2c/1i7ao9ltys6n6b2203juz60oee7i4ye.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/aVmYfvbpenotiou.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/b/b7/pipmf124m9vslyng168y2jqqghbw8co.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/2/28/f5lvqqy0ewq03m9mtgqhsvm296kgbo9.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/pTOoGEbsBeqluui.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/RUORkCbpenojqcc.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/frekkAboDdbrdFs.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/XTCHekbpnfmmFbq.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/LilGHAboBvtupov.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/jwkppfbpjygjADg.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/MCYGEmbteznAsAa.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/2/29/mz6c850s1qpe34qrsay3s40a5m45bet.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/CpFpBvbpcqmfhec.gif!a-3-854x.gif": {
+      "state": "unverified",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/QsfemibpglDDrFE.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/yTtMtKbteznAvoo.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/utPRvEbsBeqlvyk.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vkdxqvboFEkcfpE.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/7/73/437mt84t1u6y61kdtrms2i8tcbxw9e9.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/FDcSTybpkvqlCek.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/DUoolpboEsnzmvz.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/dHQzhRboyErqmEn.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/a/ab/8cuyk4azfiglrkft72yntsx7rozqim8.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/xtNMheboCzjeaqm.png!a-3-854x.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/iViOjobpxaAnmly.gif!a-3-854x.gif": {
+      "state": "unverified",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/KQrayAbphBgDcky.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vmvgwJbpmihuqki.jpg!a-3-854x.jpg": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
+    },
+    "https://patchwiki.biligame.com/images/qqspeed/c/c8/3rugtijruk5wnx9rxsuu4dy302i1zp4.png": {
+      "state": "ok",
+      "at": "2026-12-19T18:24:31+08:00"
     }
   },
   "dexMediaAttempts": {
@@ -46529,45 +46892,46 @@
     "dex-4e4151195c61aba29c": "2026-12-19T12:30:54+08:00"
   },
   "bulkState": {
-    "last": "2026-12-19T16:32:36+08:00",
+    "last": "2026-12-19T18:25:12+08:00",
     "sources": {
       "QCar完整JSON": {
         "ok": true,
         "count": 208
       },
       "QCar名稱索引": {
-        "ok": true,
-        "count": 208
+        "ok": false,
+        "error": "HTTPError",
+        "count": 0
       },
       "赛车图鉴": {
-        "ok": true,
-        "count": 95,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError"
       },
       "宠物图鉴": {
         "ok": false,
         "count": 0,
-        "error": null
+        "error": "HTTPError"
       },
       "套装图鉴": {
         "ok": false,
         "count": 0,
-        "error": null
+        "error": "HTTPError"
       },
       "赛道图鉴": {
-        "ok": true,
-        "count": 131,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError"
       },
       "座椅图鉴": {
         "ok": false,
         "count": 0,
-        "error": null
+        "error": "HTTPError"
       },
       "荣誉称号": {
         "ok": false,
         "count": 0,
-        "error": null
+        "error": "HTTPError"
       },
       "个性化装饰": {
         "ok": false,
@@ -46575,56 +46939,55 @@
         "error": "HTTPError"
       },
       "4399 賽車": {
-        "ok": false,
-        "error": "TimeoutError",
-        "count": 0
+        "ok": true,
+        "count": 57
       },
       "4399 服飾": {
         "ok": true,
         "count": 45
       },
       "分類 赛车": {
-        "ok": true,
-        "count": 100,
-        "more": true
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError"
       },
       "分類 赛车皮肤": {
         "ok": false,
         "count": 0,
-        "more": false
+        "error": "HTTPError"
       },
       "分類 宠物": {
-        "ok": true,
-        "count": 100,
-        "more": true
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError"
       },
       "分類 骑宠": {
         "ok": false,
         "count": 0,
-        "more": false
+        "error": "HTTPError"
       },
       "分類 套装": {
         "ok": false,
         "count": 0,
-        "more": false
+        "error": "HTTPError"
       },
       "分類 座椅": {
         "ok": false,
         "count": 0,
-        "more": false
+        "error": "HTTPError"
       },
       "分類 开场show": {
         "ok": false,
         "count": 0,
-        "more": false
+        "error": "HTTPError"
       },
       "歷史資料逐頁掃描": {
         "ok": true,
-        "count": 9,
-        "articles": 11,
-        "events": 1,
-        "nextPage": 29,
-        "pending": 3
+        "count": 8,
+        "articles": 16,
+        "events": 0,
+        "nextPage": 30,
+        "pending": 0
       },
       "BWIKI批量圖片": {
         "ok": true,
@@ -47030,14 +47393,26 @@
       "https://news.17173.com/z/qqfcsy/content/12022020/180556292.shtml": "2026-12-19T16:32:36+08:00",
       "https://news.17173.com/z/qqfcsy/content/11302020/134048006.shtml": "2026-12-19T16:32:36+08:00",
       "https://news.17173.com/z/qqfcsy/content/11292020/161648888.shtml": "2026-12-19T16:32:36+08:00",
-      "https://news.17173.com/z/qqfcsy/content/11282020/163458425.shtml": "2026-12-19T16:32:36+08:00"
+      "https://news.17173.com/z/qqfcsy/content/11282020/163458425.shtml": "2026-12-19T16:32:36+08:00",
+      "https://news.17173.com/z/qqfcsy/content/12022020/180545082.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/12012020/175003767.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11292020/161659060.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11272020/183414059.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11262020/183650545.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11222020/185519871.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11222020/185511514.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11212020/180859445.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11212020/180852964.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11192020/183809040.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11192020/183801600.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11192020/183750446.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11172020/162300645.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11172020/162243864.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11162020/093351294.shtml": "2026-12-19T18:25:12+08:00",
+      "https://news.17173.com/z/qqfcsy/content/11162020/093339250.shtml": "2026-12-19T18:25:12+08:00"
     },
-    "pending": [
-      "https://news.17173.com/z/qqfcsy/content/12022020/180545082.shtml",
-      "https://news.17173.com/z/qqfcsy/content/12012020/175003767.shtml",
-      "https://news.17173.com/z/qqfcsy/content/11292020/161659060.shtml"
-    ],
-    "cursor": 29
+    "pending": [],
+    "cursor": 30
   },
   "wikiFileAttempts": {
     "dex-5673f4f66cde3b6c48": "2026-12-17T20:37:50+08:00",
@@ -47491,18 +47866,18 @@
     "dex-cc20a2fcf640b234e9": "2026-12-19T16:32:36+08:00",
     "dex-481b6ea0d91af5cbf1": "2026-12-19T16:32:36+08:00",
     "dex-044ec91ee8c8b8ccf8": "2026-12-19T16:32:36+08:00",
-    "dex-a3b0a02dc542f281bf": "2026-12-18T18:36:23+08:00",
-    "dex-6526ab2a0e2c9d2752": "2026-12-18T18:36:23+08:00",
-    "dex-bcdff392d183df33c2": "2026-12-18T18:36:23+08:00",
-    "dex-e9af7738d0247bb7e8": "2026-12-18T18:36:23+08:00",
-    "dex-7626f236ca9e854b02": "2026-12-18T18:36:23+08:00",
-    "dex-3d9a3d528f5a949422": "2026-12-18T18:36:23+08:00",
-    "dex-6e8ee4dfaf56c67e2d": "2026-12-18T18:36:23+08:00",
-    "dex-6911908e4ed3eeb7b6": "2026-12-18T18:36:23+08:00",
-    "dex-1362e399bc4d1befa1": "2026-12-18T18:36:23+08:00",
-    "dex-c630899b79ab783fa6": "2026-12-18T18:36:23+08:00",
-    "dex-1ebf5135d46a4e7ad7": "2026-12-18T18:36:23+08:00",
-    "dex-b5b8fc7e6afe8164bf": "2026-12-18T18:36:23+08:00",
+    "dex-a3b0a02dc542f281bf": "2026-12-19T18:25:12+08:00",
+    "dex-6526ab2a0e2c9d2752": "2026-12-19T18:25:12+08:00",
+    "dex-bcdff392d183df33c2": "2026-12-19T18:25:12+08:00",
+    "dex-e9af7738d0247bb7e8": "2026-12-19T18:25:12+08:00",
+    "dex-7626f236ca9e854b02": "2026-12-19T18:25:12+08:00",
+    "dex-3d9a3d528f5a949422": "2026-12-19T18:25:12+08:00",
+    "dex-6e8ee4dfaf56c67e2d": "2026-12-19T18:25:12+08:00",
+    "dex-6911908e4ed3eeb7b6": "2026-12-19T18:25:12+08:00",
+    "dex-1362e399bc4d1befa1": "2026-12-19T18:25:12+08:00",
+    "dex-c630899b79ab783fa6": "2026-12-19T18:25:12+08:00",
+    "dex-1ebf5135d46a4e7ad7": "2026-12-19T18:25:12+08:00",
+    "dex-b5b8fc7e6afe8164bf": "2026-12-19T18:25:12+08:00",
     "dex-c82d80a739f5b62fcb": "2026-12-18T20:38:20+08:00",
     "dex-398fbc6c6503e0b709": "2026-12-18T20:38:20+08:00",
     "dex-a08eb9528badb16666": "2026-12-18T20:38:20+08:00",
@@ -47949,6 +48324,18 @@
     {
       "at": "2026-12-19T16:30:06+08:00",
       "added": 1,
+      "quality": {
+        "raw": 371,
+        "items": 290,
+        "periods": 343,
+        "withImages": 110,
+        "missingImages": 180,
+        "conflicts": 4
+      }
+    },
+    {
+      "at": "2026-12-19T18:23:15+08:00",
+      "added": 0,
       "quality": {
         "raw": 371,
         "items": 290,
